@@ -9,6 +9,7 @@
   - Yen-Ju Chen
   - Shin'ya Nishida
   publisher: arXiv
+  date_precision: day
   date: '2025-12-10'
   link: https://doi.org/10.48550/arXiv.2512.09573
   type: paper
@@ -21,10 +22,9 @@
   - VLM
   - IQA
   - low-level perception
+  date_source: https://arxiv.org/abs/2512.09573
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://arxiv.org/abs/2512.09573
 - id: doi:10.1007/978-981-95-4378-6_20
   title: "Building Reasonable Inference for\_Vision-Language Models in\_Blind Image\
     \ Quality Assessment"
@@ -34,6 +34,7 @@
   - Yen-ju Chen
   - "Shin\u2019ya Nishida"
   publisher: Lecture Notes in Computer Science
+  date_precision: day
   date: '2025-11-09'
   link: https://doi.org/10.1007/978-981-95-4378-6_20
   type: paper
@@ -46,10 +47,9 @@
   - VLM
   - IQA
   - reasoning
+  date_source: https://api.crossref.org/works/10.1007/978-981-95-4378-6_20
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1007/978-981-95-4378-6_20
 - id: doi:10.1167/jov.25.8.19
   title: Revealing temporal dynamics of the visuomotor system via continuous tracking
     of position and attribute
@@ -58,6 +58,7 @@
   - Zitang Sun
   - Shin'ya Nishida
   publisher: Journal of Vision
+  date_precision: day
   date: '2025-07-24'
   link: https://doi.org/10.1167/jov.25.8.19
   type: paper
@@ -70,13 +71,12 @@
   - temporal dynamics
   - continuous tracking
   - visuomotor
-  plugin: sources.py
-  file: sources_novel_20251121.yaml
-  date_precision: day
   date_source: https://api.crossref.org/works/10.1167/jov.25.8.19
   image_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12309616/#fig1
   image_credit: "Chen, Sun & Nishida \xB7 2025 \xB7 Figure 1"
   image_license: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  plugin: sources.py
+  file: sources_novel_20251121.yaml
 - id: doi:10.1038/s42256-025-01068-w
   title: Machine learning modelling for multi-order human visual motion processing
   authors:
@@ -86,6 +86,7 @@
   - Yuan Li
   - "Shin\u2019ya Nishida"
   publisher: Nature Machine Intelligence
+  date_precision: day
   date: '2025-07-15'
   link: https://doi.org/10.1038/s42256-025-01068-w
   type: paper
@@ -98,10 +99,9 @@
   - machine learning
   - motion perception
   - computational modeling
+  date_source: https://api.crossref.org/works/10.1038/s42256-025-01068-w
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1038/s42256-025-01068-w
 - id: doi:10.1371/journal.pcbi.1013001
   title: Human visual grouping based on within- and cross-area temporal correlations
   authors:
@@ -109,6 +109,7 @@
   - Zitang Sun
   - "Shin\u2019ya Nishida"
   publisher: PLOS Computational Biology
+  date_precision: day
   date: '2025-09-11'
   link: https://doi.org/10.1371/journal.pcbi.1013001
   type: paper
@@ -121,10 +122,9 @@
   - computational modeling
   - temporal correlation
   - segmentation
+  date_source: https://api.crossref.org/works/10.1371/journal.pcbi.1013001
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1371/journal.pcbi.1013001
 - id: doi:10.1167/jov.24.10.374
   title: Acquisition of second-order motion perception by learning to recognize the
     motion of objects made by non-diffusive materials
@@ -134,6 +134,7 @@
   - Yung-Hao Yang
   - "Shin\u2019ya Nishida"
   publisher: Journal of Vision
+  date_precision: day
   date: '2024-09-15'
   link: https://doi.org/10.1167/jov.24.10.374
   type: paper
@@ -144,10 +145,9 @@
   - second-order motion
   - material perception
   - motion processing
+  date_source: https://api.crossref.org/works/10.1167/jov.24.10.374
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1167/jov.24.10.374
 - id: doi:10.1167/jov.24.10.465
   title: Temporal Dynamics Gap between Position Tracking and Attribute Tracking
   authors:
@@ -155,6 +155,7 @@
   - Zitang Sun
   - "Shin\u2019ya Nishida"
   publisher: Journal of Vision
+  date_precision: day
   date: '2024-09-15'
   link: https://doi.org/10.1167/jov.24.10.465
   type: paper
@@ -166,10 +167,9 @@
   - temporal dynamics
   - position tracking
   - attribute tracking
+  date_source: https://api.crossref.org/works/10.1167/jov.24.10.465
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1167/jov.24.10.465
 - id: doi:10.1167/jov.24.5.15
   title: Feature-invariant processing of spatial segregation based on temporal asynchrony
   authors:
@@ -177,6 +177,7 @@
   - Zitang Sun
   - Shin'ya Nishida
   publisher: Journal of Vision
+  date_precision: day
   date: '2024-05-30'
   link: https://doi.org/10.1167/jov.24.5.15
   type: paper
@@ -188,13 +189,12 @@
   - temporal asynchrony
   - spatial segregation
   - feature-invariant
-  plugin: sources.py
-  file: sources_novel_20251121.yaml
-  date_precision: day
   date_source: https://api.crossref.org/works/10.1167/jov.24.5.15
   image_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11146091/#fig2
   image_credit: "Chen, Sun & Nishida \xB7 2024 \xB7 Figure 2"
   image_license: https://creativecommons.org/licenses/by-nc-nd/4.0/
+  plugin: sources.py
+  file: sources_novel_20251121.yaml
 - id: doi:10.1167/jov.23.9.4894
   title: 'Modeling of Human Motion Perception Mechanism: A Simulation based on Deep
     Neural Network and Attention Transformer'
@@ -204,6 +204,7 @@
   - Yung-Hao Yang
   - "Shin\u2019ya Nishida"
   publisher: Journal of Vision
+  date_precision: day
   date: '2023-08-01'
   link: https://doi.org/10.1167/jov.23.9.4894
   type: paper
@@ -214,10 +215,9 @@
   - motion perception
   - deep neural network
   - attention transformer
+  date_source: https://api.crossref.org/works/10.1167/jov.23.9.4894
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1167/jov.23.9.4894
 - id: doi:10.1167/jov.23.9.4864
   title: Temporal limits of visual segmentation based on temporal asynchrony in luminance,
     color, motion direction, and their mixtures
@@ -225,6 +225,7 @@
   - Yen-Ju Chen
   - "Shin\u2019ya Nishida"
   publisher: Journal of Vision
+  date_precision: day
   date: '2023-08-01'
   link: https://doi.org/10.1167/jov.23.9.4864
   type: paper
@@ -237,10 +238,9 @@
   - luminance
   - color
   - motion direction
+  date_source: https://api.crossref.org/works/10.1167/jov.23.9.4864
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1167/jov.23.9.4864
 - id: arxiv:2305.09156
   title: Modelling Human Visual Motion Processing with Trainable Motion Energy Sensing
     and a Self-attention Network
@@ -250,6 +250,7 @@
   - Yung-hao Yang
   - Shin'ya Nishida
   publisher: arXiv
+  date_precision: day
   date: '2023-05-16'
   link: https://arxiv.org/abs/2305.09156
   type: paper
@@ -260,10 +261,9 @@
   - preprint
   - motion energy
   - self-attention
+  date_source: https://arxiv.org/abs/2305.09156
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://arxiv.org/abs/2305.09156
 - id: doi:10.1109/MDM.2019.00112
   title: Application of Weighted Alternating Least Squares on Constructing the Disease
     Networks in the Heterogeneous Process of Aging
@@ -274,6 +274,7 @@
   - Te-Tien Ting
   - Ta-Chien Chan
   publisher: IEEE International Conference on Mobile Data Management (MDM)
+  date_precision: month
   date: '2019-06-01'
   link: https://doi.org/10.1109/MDM.2019.00112
   type: paper
@@ -284,10 +285,9 @@
   - disease networks
   - aging
   - data mining
+  date_source: https://api.crossref.org/works/10.1109/MDM.2019.00112
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: month
-  date_source: https://api.crossref.org/works/10.1109/MDM.2019.00112
 - id: doi:10.32470/CCN.2023.1080-0
   title: 'Comparative Analysis of Visual Motion Perception: Computer Vision Models
     versus Human Vision'
@@ -297,6 +297,7 @@
   - Yung-Hao Yang
   - Shin'ya Nishida
   publisher: Conference on Cognitive Computational Neuroscience (CCN)
+  date_precision: year
   date: '2023-01-01'
   link: https://doi.org/10.32470/CCN.2023.1080-0
   type: paper
@@ -307,16 +308,16 @@
   - motion perception
   - human vs computer vision
   - comparative analysis
+  date_source: https://api.crossref.org/works/10.32470/CCN.2023.1080-0
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: year
-  date_source: https://api.crossref.org/works/10.32470/CCN.2023.1080-0
 - id: doi:10.1167/jov.22.14.3830
   title: 'Generalized form of common fate: evidence of structure dominance effect'
   authors:
   - Yen-Ju Chen
   - Pi-Chun Huang
   publisher: Journal of Vision
+  date_precision: day
   date: '2022-12-05'
   link: https://doi.org/10.1167/jov.22.14.3830
   type: paper
@@ -327,10 +328,9 @@
   - common fate
   - temporal structure
   - grouping
+  date_source: https://api.crossref.org/works/10.1167/jov.22.14.3830
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1167/jov.22.14.3830
 - id: doi:10.1167/jov.21.9.2137
   title: Temporal synchrony accompany with structure cue is more effective in the
     segmentation task
@@ -338,6 +338,7 @@
   - Yen-Ju Chen
   - Pi-Chun Huang
   publisher: Journal of Vision
+  date_precision: day
   date: '2021-09-27'
   link: https://doi.org/10.1167/jov.21.9.2137
   type: paper
@@ -348,7 +349,6 @@
   - temporal synchrony
   - structure cue
   - segmentation
+  date_source: https://api.crossref.org/works/10.1167/jov.21.9.2137
   plugin: sources.py
   file: sources_novel_20251121.yaml
-  date_precision: day
-  date_source: https://api.crossref.org/works/10.1167/jov.21.9.2137
