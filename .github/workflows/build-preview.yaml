@@ -18,7 +18,8 @@ permissions:
 
 jobs:
   build-preview:
-    runs-on: ubuntu-latest
+    # Match the live build environment for posix-spawn compatibility.
+    runs-on: ubuntu-24.04
 
     steps:
       - name: Debug dump
