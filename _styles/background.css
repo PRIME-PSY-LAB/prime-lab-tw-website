@@ -17,4 +17,10 @@
   z-index: -1;
 }
 
+@media (max-width: 700px) {
+  header.background::before {
+    background-image: var(--image-small, var(--image));
+  }
+}
+
 /*# sourceMappingURL=background.css.map */
