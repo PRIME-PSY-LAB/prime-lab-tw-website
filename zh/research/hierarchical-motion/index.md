@@ -9,9 +9,12 @@ tags:
   - 運動知覺
   - 深度學習
   - 計算建模
+seo_description: "階層式運動知覺合作研究，比較計算模型與人類視覺在局部訊號整合及物件運動表徵上的表現，並連結 VSS 2026 會議發表紀錄。"
+research_status: "合作研究：下列 VSS 2026 海報為可核實的會議成果。本頁較廣泛的建模方向為研究目標，未據此宣稱已有完整期刊論文。"
+research_sources:
+  - label: "VSS 2026 poster"
+    url: /assets/posters/vss2026-he-hierarchical-motion-poster.pdf
 ---
-
-# 階層式運動知覺模型
 
 本研究探索如何建立更接近人類視覺系統的階層式運動知覺模型。核心問題是：模型如何從局部影像變化整合出穩定的物體運動與結構？
 

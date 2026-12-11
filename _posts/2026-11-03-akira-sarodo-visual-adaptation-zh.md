@@ -2,7 +2,7 @@
 title: "與國際學者走進知覺研究：立命館大學佐良土晟博士來訪"
 lang: zh
 translation_key: akira-sarodo-visual-adaptation
-image: /images/blog/akira-sarodo-20261103/seminar-audience.jpg
+image: /images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp
 permalink: /zh/2026/11/03/akira-sarodo-visual-adaptation.html
 author: Yen-Ju Chen
 highlight: true
@@ -11,6 +11,7 @@ tags:
   - 國際交流
   - 視覺知覺
   - 東吳大學
+seo_description: "Akira Sarodo 博士來訪東吳大學與 PRIME Lab，透過視覺適應研究與課堂交流，讓學生接觸國際研究現場。"
 ---
 
 <!-- excerpt start -->
@@ -18,8 +19,8 @@ tags:
 <!-- excerpt end -->
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/seminar-audience.jpg"
-  link="/images/blog/akira-sarodo-20261103/seminar-audience.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp"
   caption="心理學系學生於 C301 教室參與英語講座。"
   width="100%"
 %}
@@ -41,15 +42,15 @@ tags:
 <div class="seminar-photo-grid">
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/research-presentation.jpg"
-  link="/images/blog/akira-sarodo-20261103/research-presentation.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/research-presentation.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/research-presentation.webp"
   caption="佐良土博士說明視覺適應的實驗設計與結果。"
   width="100%"
 %}
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/classroom-view.jpg"
-  link="/images/blog/akira-sarodo-20261103/classroom-view.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/classroom-view.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/classroom-view.webp"
   caption="講座現場：從課堂後方望向講者與投影畫面。"
   width="100%"
 %}
@@ -63,8 +64,8 @@ tags:
 感謝佐良土博士來訪與分享，也謝謝參與講座的同學與老師。
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
   caption="活動合影。成人由左至右為系主任、佐良土晟博士、陳彥儒老師及另一位同行學者。"
   width="100%"
 %}
@@ -74,15 +75,15 @@ tags:
 <div class="seminar-photo-grid seminar-photo-grid--portraits">
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
   caption="來訪學者與東吳心理系教師合影。"
   width="100%"
 %}
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
   caption="來訪合影的另一個角度。"
   width="100%"
 %}
@@ -94,8 +95,8 @@ tags:
 <summary>活動海報：講題與講者簡介</summary>
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/seminar-poster.jpg"
-  link="/images/blog/akira-sarodo-20261103/seminar-poster.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/seminar-poster.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/seminar-poster.webp"
   caption="2026 年 11 月 3 日心理學系專題講座海報。"
   width="100%"
 %}

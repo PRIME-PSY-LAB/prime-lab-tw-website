@@ -2,6 +2,7 @@
   <input
     type="text"
     class="search-input"
+    aria-label="{% if page.lang == 'zh' %}搜尋本頁內容{% elsif page.lang == 'ja' %}このページ内を検索{% else %}Search items on this page{% endif %}"
     oninput="onSearchInput(this)"
     placeholder="Search items on this page"
   />

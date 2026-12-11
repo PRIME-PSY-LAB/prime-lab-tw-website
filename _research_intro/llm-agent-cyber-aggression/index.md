@@ -12,9 +12,12 @@ tags:
   - computational social science
   - personality modeling
   - QLoRA
+seo_description: "A collaborative LLM-agent simulation project on exclusionary cyber aggression, moderator behavior, and group traits. Simulation findings require validation with human participants."
+research_status: "Collaborative method-development project: the design uses LLM-agent simulations. No peer-reviewed results are linked here; outputs require comparison with human-participant data and are not direct evidence of human behavior."
+research_sources:
+  - label: "Cheng-Yen Wang — collaborator profile"
+    url: https://resume.thu.edu.tw/portfolio/main/if266/B00
 ---
-
-# LLM Agent Simulation of Exclusionary Cyber Aggression
 
 This collaborative project examines how moderator behavior and the proportion of group members with higher dark-triad tendencies may jointly shape exclusionary cyber aggression in simulated online groups. It uses large language model (LLM) agents to run a controlled in-silico experiment before later comparison with small-scale human data.
 

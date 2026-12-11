@@ -9,6 +9,11 @@ tags:
   - 時間知覚
   - 感情
   - 接近動機
+seo_description: "学部卒業研究と学会ポスターに基づき、接近動機の交絡を制御しながら、正の IAPS 画像による覚醒度と時間知覚の関係を検討します。"
+research_status: "研究記録：主宰者の業績に記載された学部卒業研究と 2019 年の学会ポスターをまとめています。本計画の学術論文や公開学位論文のリンクは確認できていません。"
+research_sources:
+  - label: "Yen-Ju Chen — research record"
+    url: /ja/members/yen-ju-chen/
 ---
 
 ## 概要

@@ -12,9 +12,12 @@ tags:
   - 計算社會科學
   - 人格建模
   - QLoRA
+seo_description: "以大型語言模型代理人模擬排擠型網路攻擊的合作研究，探討管理者行為與群體特質；模擬結果仍需人類參與者研究驗證。"
+research_status: "合作方法開發計畫：研究設計使用 LLM 代理人模擬，目前未連結同儕審查成果；模擬輸出仍需與人類參與者資料比較，不直接作為人類行為證據。"
+research_sources:
+  - label: "Cheng-Yen Wang — collaborator profile"
+    url: https://resume.thu.edu.tw/portfolio/main/if266/B00
 ---
-
-# 排他性網路攻擊的大型語言模型代理人模擬
 
 本合作計畫探討管理員行為與群體中較高暗黑人格傾向成員的比例，如何共同影響模擬線上群體中的排他性網路攻擊。研究先以大型語言模型（LLM）代理人建立可控制的矽基實驗環境，再規劃與小規模真人資料比較。
 

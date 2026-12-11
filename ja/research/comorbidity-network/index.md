@@ -4,14 +4,17 @@ title: 身体疾患と精神疾患の併存ネットワーク
 lang: ja
 translation_key: comorbidity-network
 permalink: /ja/research/comorbidity-network/
-image: /images/Research_Intro_image/comorbidity-network/IMG1.png
+image: /images/optimized/Research_Intro_image/comorbidity-network/IMG1.webp
 tags:
   - データマイニング
   - 疾患ネットワーク
   - 高齢化
+seo_description: "身体疾患と精神疾患の併存ネットワークに重み付き交互最小二乗法を適用した研究。IEEE MDM 2019 の発表論文と手法を紹介します。"
+research_status: "発表済み学会研究：IEEE MDM 2019 の会議論文に基づきます。以下の臨床応用は可能性の検討であり、診断ツールとして検証されたものではありません。"
+research_sources:
+  - label: "IEEE MDM (2019)"
+    url: https://doi.org/10.1109/MDM.2019.00112
 ---
-
-# 身体疾患と精神疾患の併存ネットワーク
 
 疾患がどのように同時に生じるのかを理解することは、共有された生物学的機構、生活習慣リスク、医療経路を明らかにする手がかりになります。本プロジェクトでは、**人口レベルの併存疾患パターン**を検討し、大規模健康記録データから疾患関係を再構成・分析するために **Weighted Alternating Least Squares (WALS)** を導入しました。
 
@@ -77,7 +80,7 @@ WALS は、偶然の同時発生によるノイズを抑えながら、弱いが
 
 ## 図
 
-![併存ネットワーク図]({{ "/images/Research_Intro_image/comorbidity-network/IMG1.png" | relative_url }})
+![併存ネットワーク図]({{ "/images/optimized/Research_Intro_image/comorbidity-network/IMG1.webp" | relative_url }})
 
 *図。（a）研究ワークフロー（データ → 行列 → embedding → ネットワーク）。（b）概念的な併存ネットワーク。（c）簡略化された WALS 処理パイプライン。*
 

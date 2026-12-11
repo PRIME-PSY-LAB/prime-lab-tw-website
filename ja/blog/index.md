@@ -6,6 +6,7 @@ permalink: /ja/blog/
 nav:
   order: 4
   tooltip: ニュースと研究ノート
+seo_description: "PRIME Lab の研究進捗、研究計画、研究者の訪問、学会発表、大学での学術交流に関するニュースを掲載しています。"
 ---
 
 # {% include icon.html icon="fa-solid fa-feather-pointed" %} ブログ

@@ -10,6 +10,7 @@ tags:
   - visual perception
   - motion perception
   - hierarchical motion
+seo_description: "Ziwei He presents collaborative research on hierarchical motion perception at VSS 2026. View the poster topic, collaborators, and conference photos."
 ---
 
 ![Ziwei He presenting the hierarchical motion poster at VSS 2026]({{ "/images/activity/vss2026-he-poster-session.jpg" | relative_url }})
@@ -18,7 +19,7 @@ On May 19, 2026, my junior colleague from Kyoto University, Ziwei He, presented 
 
 [Download the VSS 2026 poster]({{ "/assets/posters/vss2026-he-hierarchical-motion-poster.pdf" | relative_url }})
 
-![Preview of the VSS 2026 poster]({{ "/images/blog/vss2026-he-hierarchical-motion/poster-preview.png" | relative_url }})
+![Preview of the VSS 2026 poster]({{ "/images/optimized/blog/vss2026-he-hierarchical-motion/poster-preview.webp" | relative_url }})
 
 The study asks a deceptively simple question: when a visual scene contains several nested moving layers, which parts of the hierarchy actually shape perceived relative motion? In everyday perception, motion is rarely a single vector. A walking person translates through space, limbs swing relative to the body, and local elements can move within larger moving structures. Human vision must therefore decide not only what is moving, but also which object should serve as the reference frame for that motion.
 

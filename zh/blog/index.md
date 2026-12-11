@@ -6,6 +6,7 @@ permalink: /zh/blog/
 nav:
   order: 4
   tooltip: 最新消息與研究筆記
+seo_description: "閱讀 PRIME Lab 的研究進展、計畫里程碑、學者來訪、會議發表及學術推廣紀錄，掌握實驗室最新消息。"
 ---
 
 # {% include icon.html icon="fa-solid fa-feather-pointed" %} 部落格

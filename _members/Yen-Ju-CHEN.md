@@ -2,7 +2,7 @@
 name: Yen-Ju Chen
 lang: en
 translation_key: yen-ju-chen
-image: images/PersonalPhoto/YJC.jpg
+image: images/optimized/PersonalPhoto/YJC.webp
 role: pi
 position: Assistant Professor
 description: Assistant Professor
@@ -19,6 +19,7 @@ links:
   orcid: 0000-0002-2038-1440
   github: gloneer
   email: yen-ju.chen@scu.edu.tw
+seo_description: "Yen-Ju Chen, Project Assistant Professor in Psychology at Soochow University and PRIME Lab principal investigator. Research interests, academic record, teaching, and publications."
 ---
 
 <details class="collapse-block">
@@ -178,7 +179,7 @@ Department of Psychology, Soochow University, Taipei, Taiwan (2017/09 - 2018/09)
 
 - **Chen, Y. J.**, Sun, Z., & Nishida, S. (2025). Revealing temporal dynamics of the visuomotor system via continuous tracking of position and attribute. *Journal of Vision*, 25(8), 19. https://doi.org/10.1167/jov.25.8.19
 - **Chen, Y. J.**, Sun, Z., & Nishida, S. (2025). Human visual grouping based on within- and cross-area temporal correlations. *PLOS Computational Biology*, 21(9), e1013001. https://doi.org/10.1371/journal.pcbi.1013001
-- Sun, Z., **Chen, Y. J.**, Yang, Y. H., & Nishida, S. (2025). Machine learning modeling for multi-order human visual motion processing. *Nature Machine Intelligence*. https://doi.org/10.1038/s42256-025-01068-w
+- Sun, Z., **Chen, Y. J.**, Yang, Y. H., Li, Y., & Nishida, S. (2025). Machine learning modelling for multi-order human visual motion processing. *Nature Machine Intelligence*. https://doi.org/10.1038/s42256-025-01068-w
 - **Chen, Y. J.**, Sun, Z., & Nishida, S. (2024). Feature-invariant processing of spatial segregation based on temporal asynchrony. *Journal of Vision*, 24(5), 15. https://doi.org/10.1167/jov.24.5.15
 
 **Conference Articles**
@@ -195,10 +196,10 @@ Department of Psychology, Soochow University, Taipei, Taiwan (2017/09 - 2018/09)
 - **Chen, Y. J.**, Sun, Z., & Nishida, S. Y. (2025). Temporal dynamics of spatial segmentation based on temporal correlation measured by continuous tracking. *Journal of Vision*, 25(9), 1996-1996. https://doi.org/10.1167/jov.25.9.1996
 - **Chen, Y. J.**, Sun, Z., & Nishida, S. Y. (2024). Square versus triangular wave modulation in temporal asynchrony segmentation: An insight into underlying computation. Asia Pacific Conference on Vision, Singapore.
 - **Chen, Y. J.**, Sun, Z., & Nishida, S. Y. (2024). The role of cross-area and within-area temporal correlations in visual segmentation. European Conference on Visual Perception 2024, Aberdeen, UK.
-- **Chen, Y. J.**, Sun, Z., & Nishida, S. Y. (2024). Temporal dynamics gap between position tracking and attribute tracking. *Journal of Vision*, 24(10), 465-465. https://doi.org/10.1167/jov.24.10.465
-- Sun, Z., **Chen, Y. J.**, Yang, Y. H., & Nishida, S. Y. (2024). Acquisition of second-order motion perception by learning to recognize the motion of objects made by non-diffusive materials. *Journal of Vision*, 24(10), 4894-4894. https://doi.org/10.1167/jov.23.9.4894
-- **Chen, Y. J.**, & Nishida, S. Y. (2023). Temporal limits of visual segmentation based on temporal asynchrony in luminance, color, motion direction, and their mixtures. *Journal of Vision*, 23(9), 4864-4864. https://doi.org/10.1167/jov.23.9.4864
-- Sun, Z., **Chen, Y. J.**, Yang, Y. H., & Nishida, S. Y. (2023). Modeling of human motion perception mechanism: A simulation based on deep neural network and attention transformer. *Journal of Vision*, 23(9), 4894-4894. https://doi.org/10.1167/jov.23.9.4894
+- **Chen, Y. J.**, Sun, Z., & Nishida, S. (2024). Temporal dynamics gap between position tracking and attribute tracking. *Journal of Vision*, 24(10), 465-465. https://doi.org/10.1167/jov.24.10.465
+- Sun, Z., **Chen, Y. J.**, Yang, Y. H., & Nishida, S. (2024). Acquisition of second-order motion perception by learning to recognize the motion of objects made by non-diffusive materials. *Journal of Vision*, 24(10), 374. https://doi.org/10.1167/jov.24.10.374
+- **Chen, Y. J.**, & Nishida, S. (2023). Temporal limits of visual segmentation based on temporal asynchrony in luminance, color, motion direction, and their mixtures. *Journal of Vision*, 23(9), 4864-4864. https://doi.org/10.1167/jov.23.9.4864
+- Sun, Z., **Chen, Y. J.**, Yang, Y. H., & Nishida, S. (2023). Modeling of human motion perception mechanism: A simulation based on deep neural network and attention transformer. *Journal of Vision*, 23(9), 4894-4894. https://doi.org/10.1167/jov.23.9.4894
 - **Chen, Y. J.**, & Huang, P. C. (2022). Generalized form of common fate: Evidence of structure dominance effect. *Journal of Vision*, 22(14), 3830-3830. https://doi.org/10.1167/jov.22.14.3830
 - Kao, J. F., **Chen, Y. J.**, Huang, P. C., & Hsieh, S. (2022). How age affects the preparation effects under cross-modal switching: Evidence from behavioral and ERP measures. *Perception*, 51, 157-157.
 - **Chen, Y. J.**, & Huang, P. C. (2021). Temporal synchrony accompany with structure cue is more effective in the segmentation task. *Journal of Vision*, 21(9), 2137-2137. https://doi.org/10.1167/jov.21.9.2137

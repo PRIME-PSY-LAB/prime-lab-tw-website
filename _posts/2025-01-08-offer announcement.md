@@ -5,6 +5,7 @@ translation_key: first-step-as-scholar
 image: 
 author: Yen-Ju Chen
 tags: news, position
+seo_description: "Yen-Ju Chen reflects on taking the first step as a scholar and receiving an offer from Soochow University. A PRIME Lab career milestone."
 ---
 
 I'm delighted to share that I have accepted an offer to join the Department of Psychology at Soochow University (Taipei, Taiwan) as a tenure-track Assistant Professor, starting February 2026. 

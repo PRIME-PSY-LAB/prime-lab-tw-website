@@ -3,6 +3,7 @@ cite process to convert sources and metasources into full citations
 """
 
 import traceback
+import argparse
 from importlib import import_module
 from pathlib import Path
 from dotenv import load_dotenv
@@ -19,6 +20,11 @@ warnings = []
 
 # output citations file
 output_file = "_data/citations.yaml"
+
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--offline', action='store_true', help='Regenerate existing citations from manual overrides without refreshing registry metadata. New IDs require an online run.')
+args = parser.parse_args()
+existing = {entry['id']: entry for entry in load_data(output_file)} if args.offline else {}
 
 
 log()
@@ -112,6 +118,11 @@ sources = [entry for entry in sources if entry]
 
 log(f"{len(sources)} total source(s) to cite")
 
+if args.offline:
+    missing = [source['id'] for source in sources if source.get('id') and not source.get('remove') and source['id'] not in existing]
+    if missing:
+        raise SystemExit('Offline generation requires existing metadata. Run online first for: ' + ', '.join(missing))
+
 
 log()
 
@@ -141,7 +152,12 @@ for index, source in enumerate(sources):
 
         try:
             # run manubot and set citation
-            citation = cite_with_manubot(_id)
+            if args.offline:
+                if _id not in existing:
+                    raise ValueError(f'No existing metadata for {_id}; run online first')
+                citation = dict(existing[_id])
+            else:
+                citation = cite_with_manubot(_id)
 
         # if manubot cannot cite source
         except Exception as e:

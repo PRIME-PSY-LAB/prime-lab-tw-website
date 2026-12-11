@@ -3,7 +3,7 @@ name: 夏晨愷
 lang: ja
 translation_key: chen-kai-hsia
 permalink: /ja/members/chen-kai-hsia/
-image: images/PersonalPhoto/Chen-Kai-Hsia.jpg
+image: images/optimized/PersonalPhoto/Chen-Kai-Hsia.webp
 role: bs
 position: 学部生
 description: 心理学科 在学中
@@ -13,6 +13,7 @@ card:
   affiliation: 東呉大学，台北，台湾
 aliases:
   - Chen-Kai Hsia
+seo_description: "Chen-Kai Hsia は東呉大学心理学科の学部生で PRIME Lab のメンバーです。知覚心理学とヒューマン・コンピュータ・インタラクションに関心があります。"
 ---
 
 <details class="collapse-block">

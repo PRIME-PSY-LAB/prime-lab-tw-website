@@ -10,9 +10,12 @@ tags:
     - motion perception
     - deep learning
     - computational modeling
+seo_description: "A collaborative hierarchical motion perception project comparing computational models and human vision, with a link to the VSS 2026 conference presentation."
+research_status: "Collaborative research: a VSS 2026 poster is available below as the verifiable conference output. The broader modeling directions described here are research aims; this page does not establish a completed journal publication."
+research_sources:
+  - label: "VSS 2026 poster"
+    url: /assets/posters/vss2026-he-hierarchical-motion-poster.pdf
 ---
-
-# Hierarchical Motion Perception Model
 
 This project explores how to build a hierarchical motion perception model that better approximates the human visual system. The central question is how a model can integrate local image changes into stable object motion and relational structure.
 

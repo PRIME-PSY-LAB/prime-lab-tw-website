@@ -1,202 +1,264 @@
 - id: doi:10.48550/arXiv.2512.09573
   type: paper
   publisher: arXiv
-  date: 2025-12-10
+  date: '2025-12-10'
   group: highlighted
-  image: /images/PaperThumbnail/low-level-visual-perception-iqa.png
+  image: /images/optimized/PaperThumbnail/low-level-visual-perception-iqa.webp
   buttons:
-    - type: paper
-      link: https://doi.org/10.48550/arXiv.2512.09573
+  - type: paper
+    link: https://doi.org/10.48550/arXiv.2512.09573
   tags:
-    - VLM
-    - IQA
-    - low-level perception
+  - VLM
+  - IQA
+  - low-level perception
+  date_precision: day
+  date_source: https://arxiv.org/abs/2512.09573
+  link: https://doi.org/10.48550/arXiv.2512.09573
 - id: doi:10.1007/978-981-95-4378-6_20
   type: paper
-  date: 2025-11-09
+  date: '2025-11-09'
   group: highlighted
   image: /images/PaperThumbnail/ICONIP.png
   buttons:
-    - type: paper
-      link: https://doi.org/hbb5fr
+  - type: paper
+    link: https://doi.org/10.1007/978-981-95-4378-6_20
   tags:
-    - VLM
-    - IQA
-    - reasoning
+  - VLM
+  - IQA
+  - reasoning
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1007/978-981-95-4378-6_20
+  link: https://doi.org/10.1007/978-981-95-4378-6_20
 - id: doi:10.1167/jov.25.8.19
   type: paper
   publisher: Journal of Vision
-  date: 2025-07-24
+  date: '2025-07-24'
   group: highlighted
-  image: https://arvo.silverchair-cdn.com/arvo/content_public/journal/jov/938721/i1534-7362-25-8-19-f1_1753349989.00743.png?Expires=1765886870&Signature=z5ytxG1pg6Y4tXiXqxSV4g6-yE25jDIbw4hUd9C6ar1bgaakvcni41j8dOkSWXyV4D0NW~BF0KUBG30y0DG18H6B9id0Le3fVvfmtHeQEqopQ0GJbcQvfV9lWmGX8Vqg7wvN22EhMUK58MN0Wh87hxyQ5XboLsdhZ6oTS1kMR1nOOc9nVurzDIgH4RsVw06PkE01LIyvEDOEFB7rF-3DaxlCfPoBmdIEJFZv7IJIIXjzZMJIcZ8KoO9ST3Noon9vrL0kFJswTlpVedXhEJtysXkJ5t~j~YXmkpGDAciVPmV9FQ6tlSlTM6GfmFkW-g~72tFqtPbqTvD-JWkt-uM-Ng__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+  image: /images/PaperThumbnail/jov-2025-tracking.webp
   buttons:
-    - type: paper
-      link: https://doi.org/10.1167/jov.25.8.19
+  - type: paper
+    link: https://doi.org/10.1167/jov.25.8.19
   tags:
-    - temporal dynamics
-    - continuous tracking
-    - visuomotor
+  - temporal dynamics
+  - continuous tracking
+  - visuomotor
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1167/jov.25.8.19
+  link: https://doi.org/10.1167/jov.25.8.19
+  image_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC12309616/#fig1
+  image_credit: Chen, Sun & Nishida · 2025 · Figure 1
+  image_license: https://creativecommons.org/licenses/by-nc-nd/4.0/
 - id: doi:10.1038/s42256-025-01068-w
   type: paper
   publisher: Nature Machine Intelligence
-  date: 2025-07-15
+  date: '2025-07-15'
   group: highlighted
-  image: /images/PaperThumbnail/NMI.png
+  image: /images/optimized/PaperThumbnail/NMI.webp
   buttons:
-    - type: paper
-      link: https://www.nature.com/articles/s42256-025-01068-w
+  - type: paper
+    link: https://doi.org/10.1038/s42256-025-01068-w
   tags:
-    - machine learning
-    - motion perception
-    - computational modeling
+  - machine learning
+  - motion perception
+  - computational modeling
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1038/s42256-025-01068-w
+  authors:
+  - Zitang Sun
+  - Yen-Ju Chen
+  - Yung-Hao Yang
+  - Yuan Li
+  - Shin’ya Nishida
+  title: Machine learning modelling for multi-order human visual motion processing
+  link: https://doi.org/10.1038/s42256-025-01068-w
 - id: doi:10.1101/2025.03.27.645664
   remove: true
   type: paper
   publisher: bioRxiv
-  date: 2025-04-01
+  date: '2025-04-01'
   buttons:
-    - type: paper
-      link: https://doi.org/10.1101/2025.03.27.645664
+  - type: paper
+    link: https://doi.org/10.1101/2025.03.27.645664
   tags:
-    - preprint
-    - temporal correlation
-    - segmentation
+  - preprint
+  - temporal correlation
+  - segmentation
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1101/2025.03.27.645664
+  link: https://doi.org/10.1101/2025.03.27.645664
 - id: doi:10.1371/journal.pcbi.1013001
   type: paper
   publisher: PLOS Computational Biology
-  date: 2025-09-01
+  date: '2025-09-11'
   group: highlighted
-  image: /images/PaperThumbnail/PLOS2025.PNG
+  image: /images/optimized/PaperThumbnail/PLOS2025.webp
   buttons:
-    - type: paper
-      link: https://dx.plos.org/10.1371/journal.pcbi.1013001
+  - type: paper
+    link: https://doi.org/10.1371/journal.pcbi.1013001
   tags:
-    - computational modeling
-    - temporal correlation
-    - segmentation
+  - computational modeling
+  - temporal correlation
+  - segmentation
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1371/journal.pcbi.1013001
+  link: https://doi.org/10.1371/journal.pcbi.1013001
 - id: arxiv:2501.12810
   remove: true
   type: paper
   publisher: arXiv
-  date: 2025-01-24
+  date: '2025-01-22'
   buttons:
-    - type: paper
-      link: http://arxiv.org/abs/2501.12810
+  - type: paper
+    link: http://arxiv.org/abs/2501.12810
   tags:
-    - preprint
-    - motion perception
-    - deep learning
+  - preprint
+  - motion perception
+  - deep learning
+  date_precision: day
+  date_source: https://arxiv.org/abs/2501.12810
 - id: doi:10.1167/jov.24.10.374
   type: paper
   publisher: Journal of Vision
-  date: 2024-09-01
+  date: '2024-09-15'
   buttons:
-    - type: paper
-      link: https://jov.arvojournals.org/article.aspx?articleid=2801335
+  - type: paper
+    link: https://doi.org/10.1167/jov.24.10.374
   tags:
-    - second-order motion
-    - material perception
-    - motion processing
+  - second-order motion
+  - material perception
+  - motion processing
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1167/jov.24.10.374
+  link: https://doi.org/10.1167/jov.24.10.374
 - id: doi:10.1167/jov.24.10.465
   type: paper
   publisher: Journal of Vision
-  date: 2024-09-01
-  image: images/PaperThumbnail/DynaGap.png
+  date: '2024-09-15'
+  image: images/optimized/PaperThumbnail/DynaGap.webp
   buttons:
-    - type: paper
-      link: https://jov.arvojournals.org/article.aspx?articleid=2801252
+  - type: paper
+    link: https://doi.org/10.1167/jov.24.10.465
   tags:
-    - temporal dynamics
-    - position tracking
-    - attribute tracking
+  - temporal dynamics
+  - position tracking
+  - attribute tracking
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1167/jov.24.10.465
+  link: https://doi.org/10.1167/jov.24.10.465
 - id: doi:10.1167/jov.24.5.15
   type: paper
   publisher: Journal of Vision
-  date: 2024-05-31
-  image: https://arvo.silverchair-cdn.com/arvo/content_public/journal/jov/938673/m_i1534-7362-24-5-15-f2_1717084366.00956.png?Expires=1765981901&Signature=lHbKU04UxabD9MHfic54Vlj0Ek9HTcKgBPzblfWazi9fwZx8JLXZb5dvcrFT-tREtxs23k75CzFwn0kA5L7ri3QbD8dcLOmD13djQQdA6EtyKd3eXtCsrHndKoavEB2oSNxJpIN1hyAVQmJ5ihhLL2MHu5Kc5HnvJnYTvPlc6pMTA~YTuzyxuV5RGoMtscBXwszuXHkhoDATk24aoLmL6XDXQxHlt8p04kzKh~8lKb8sXUgz7FiexboaoLbNWCf03~y35Wb5a5rAGDOEPVofpoDIzs8uk~-9Im8TNkwIHw88VygOxl6MfU7EVByE~pF5OLJaNisb5v~xFbP6FZAE9A__&Key-Pair-Id=APKAIE5G5CRDK6RD3PGA
+  date: '2024-05-30'
+  image: /images/PaperThumbnail/jov-2024-asynchrony.webp
   buttons:
-    - type: paper
-      link: https://jov.arvojournals.org/article.aspx?articleid=2793706
+  - type: paper
+    link: https://doi.org/10.1167/jov.24.5.15
   tags:
-    - temporal asynchrony
-    - spatial segregation
-    - feature-invariant
+  - temporal asynchrony
+  - spatial segregation
+  - feature-invariant
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1167/jov.24.5.15
+  link: https://doi.org/10.1167/jov.24.5.15
+  image_source: https://pmc.ncbi.nlm.nih.gov/articles/PMC11146091/#fig2
+  image_credit: Chen, Sun & Nishida · 2024 · Figure 2
+  image_license: https://creativecommons.org/licenses/by-nc-nd/4.0/
 - id: doi:10.1167/jov.23.9.4894
   type: paper
   publisher: Journal of Vision
-  date: 2023-08-01
+  date: '2023-08-01'
   buttons:
-    - type: paper
-      link: https://jov.arvojournals.org/article.aspx?articleid=2791615
+  - type: paper
+    link: https://doi.org/10.1167/jov.23.9.4894
   tags:
-    - motion perception
-    - deep neural network
-    - attention transformer
+  - motion perception
+  - deep neural network
+  - attention transformer
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1167/jov.23.9.4894
+  link: https://doi.org/10.1167/jov.23.9.4894
 - id: doi:10.1167/jov.23.9.4864
   type: paper
   publisher: Journal of Vision
-  date: 2023-08-01
+  date: '2023-08-01'
   buttons:
-    - type: paper
-      link: https://jov.arvojournals.org/article.aspx?articleid=2791641
+  - type: paper
+    link: https://doi.org/10.1167/jov.23.9.4864
   tags:
-    - temporal limits
-    - segmentation
-    - luminance
-    - color
-    - motion direction
+  - temporal limits
+  - segmentation
+  - luminance
+  - color
+  - motion direction
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1167/jov.23.9.4864
+  link: https://doi.org/10.1167/jov.23.9.4864
 - id: arxiv:2305.09156
   type: paper
   publisher: arXiv
-  date: 2023-05-01
+  date: '2023-05-16'
   buttons:
-    - type: paper
-      link: https://arxiv.org/abs/2305.09156
+  - type: paper
+    link: https://arxiv.org/abs/2305.09156
   tags:
-    - preprint
-    - motion energy
-    - self-attention
+  - preprint
+  - motion energy
+  - self-attention
+  date_precision: day
+  date_source: https://arxiv.org/abs/2305.09156
 - id: doi:10.1109/MDM.2019.00112
   type: paper
   publisher: IEEE International Conference on Mobile Data Management (MDM)
-  date: 2019-06-01
+  date: '2019-06-01'
   buttons:
-    - type: paper
-      link: https://doi.org/10.1109/MDM.2019.00112
+  - type: paper
+    link: https://doi.org/10.1109/MDM.2019.00112
   tags:
-    - disease networks
-    - aging
-    - data mining
+  - disease networks
+  - aging
+  - data mining
+  date_precision: month
+  date_source: https://api.crossref.org/works/10.1109/MDM.2019.00112
+  link: https://doi.org/10.1109/MDM.2019.00112
 - id: doi:10.32470/CCN.2023.1080-0
   type: paper
   publisher: Conference on Cognitive Computational Neuroscience (CCN)
-  date: 2023-09-01
+  date: '2023-01-01'
   buttons:
-    - type: paper
-      link: https://2023.ccneuro.org/view_paper.php?PaperNum=1080
+  - type: paper
+    link: https://doi.org/10.32470/CCN.2023.1080-0
   tags:
-    - motion perception
-    - human vs computer vision
-    - comparative analysis
+  - motion perception
+  - human vs computer vision
+  - comparative analysis
+  date_precision: year
+  date_source: https://api.crossref.org/works/10.32470/CCN.2023.1080-0
+  link: https://doi.org/10.32470/CCN.2023.1080-0
 - id: doi:10.1167/jov.22.14.3830
   type: paper
   publisher: Journal of Vision
-  date: 2022-12-01
+  date: '2022-12-05'
   buttons:
-    - type: paper
-      link: https://doi.org/10.1167/jov.22.14.3830
+  - type: paper
+    link: https://doi.org/10.1167/jov.22.14.3830
   tags:
-    - common fate
-    - temporal structure
-    - grouping
+  - common fate
+  - temporal structure
+  - grouping
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1167/jov.22.14.3830
+  link: https://doi.org/10.1167/jov.22.14.3830
 - id: doi:10.1167/jov.21.9.2137
   type: paper
   publisher: Journal of Vision
-  date: 2021-09-01
+  date: '2021-09-27'
   buttons:
-    - type: paper
-      link: https://doi.org/10.1167/jov.21.9.2137
+  - type: paper
+    link: https://doi.org/10.1167/jov.21.9.2137
   tags:
-    - temporal synchrony
-    - structure cue
-    - segmentation
+  - temporal synchrony
+  - structure cue
+  - segmentation
+  date_precision: day
+  date_source: https://api.crossref.org/works/10.1167/jov.21.9.2137
+  link: https://doi.org/10.1167/jov.21.9.2137

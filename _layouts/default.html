@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-dark="false">
+<html lang="{% if page.lang == 'zh' %}zh-Hant{% elsif page.lang == 'ja' %}ja{% else %}en{% endif %}" data-dark="false">
   {% include head.html %}
   <body>
     {% include header.html %}

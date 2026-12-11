@@ -2,7 +2,7 @@
 title: "When AI Seems Omnipotent: A Seminar at NCKU Psychology"
 lang: en
 translation_key: ncku-ai-vision-seminar
-image: /images/activity/ncku-ai-seminar-20260605.jpg
+image: /images/optimized/activity/ncku-ai-seminar-20260605.webp
 author: Yen-Ju Chen
 highlight: true
 tags:
@@ -11,9 +11,10 @@ tags:
   - AI
   - visual perception
   - psychology
+seo_description: "Yen-Ju Chen returns to NCKU Psychology for an invited seminar on AI, human vision, and how psychological research can explain computational models."
 ---
 
-![Invited seminar at the Department of Psychology, National Cheng Kung University]({{ "/images/activity/ncku-ai-seminar-20260605.jpg" | relative_url }})
+![Invited seminar at the Department of Psychology, National Cheng Kung University]({{ "/images/optimized/activity/ncku-ai-seminar-20260605.webp" | relative_url }})
 
 I was grateful for the invitation from Liang-Sheng, my former junior colleague from graduate school, to return to my alma mater, the Department of Psychology at National Cheng Kung University, for a seminar. It was a special experience to stand again in a place where many of my own questions about perception, computation, and psychological theory first took shape.
 
@@ -27,7 +28,7 @@ The talk began with a familiar impression: AI now seems able to do almost everyt
 
 My answer was no. Strong performance is an engineering achievement, but it is not yet a scientific explanation of human cognition. A benchmark tells us that a system can solve a task under a defined objective and data distribution. It does not automatically tell us what problem the human mind is solving, what representation it uses, or why the mechanism takes the form it does.
 
-![Marr's three levels of analysis]({{ "/images/blog/ncku-ai-vision-seminar/slide-14-marr-three-levels.png" | relative_url }})
+![Marr's three levels of analysis]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-14-marr-three-levels.webp" | relative_url }})
 
 This distinction is close to Marr's classical three levels of analysis. A complete explanation asks about the computational goal, the algorithmic or representational process, and the physical implementation. Modern AI often pushes us toward the implementation and performance side: build a system, train it, evaluate it. Psychology must keep asking a different kind of question: what is the organism trying to compute, and why is that computation useful in the world it inhabits?
 
@@ -45,9 +46,9 @@ The seminar then turned to two research examples. The first treated AI as a **hy
 
 The second example treated AI as a **flexible stimulus generator**. In psychophysics, the hardest part is often not measuring behavior, but creating stimuli that isolate the intended variable without smuggling in unwanted confounds. When a research question requires controlling many pairwise temporal correlations among visual elements, traditional construction can quickly become mathematically impossible. A machine-learning generator can instead optimize stimuli toward a desired structure.
 
-![Feedforward generation and backward propagation loss for AI-based stimulus generation]({{ "/images/blog/ncku-ai-vision-seminar/slide-47-feedforward-backward-loss.png" | relative_url }})
+![Feedforward generation and backward propagation loss for AI-based stimulus generation]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-47-feedforward-backward-loss.webp" | relative_url }})
 
-![Behavioral results from temporal grouping research]({{ "/images/blog/ncku-ai-vision-seminar/slide-49-temporal-grouping-results.png" | relative_url }})
+![Behavioral results from temporal grouping research]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-49-temporal-grouping-results.webp" | relative_url }})
 
 This use of AI is very different from asking an AI to "give the answer." Here, the model is part of the experimental apparatus. It helps us create observations that would otherwise be difficult to obtain. The scientific value still depends on the human act of defining the question, designing the constraint, and interpreting what the resulting behavior means.
 
@@ -57,7 +58,7 @@ The talk ended with a more philosophical claim: as AI becomes better at solving 
 
 Science expands knowledge in two ways. Sometimes it fills in potential knowledge within an existing framework: a theory predicts something, an experiment tests it, and the known world grows. At other times, science changes the framework itself. It creates new measurements, new representations, and new ways of making a previously inaccessible question researchable.
 
-![Scientific revolution as a reframing of what can be measured and tested]({{ "/images/blog/ncku-ai-vision-seminar/slide-60-expanding-knowledge-boundary.png" | relative_url }})
+![Scientific revolution as a reframing of what can be measured and tested]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-60-expanding-knowledge-boundary.webp" | relative_url }})
 
 AI is already powerful in the first route. It can search, optimize, approximate, and simulate at enormous scale. But the second route remains deeply human: deciding what counts as a phenomenon, what should be measured, what is missing from our current language, and what kind of question would make the invisible visible.
 

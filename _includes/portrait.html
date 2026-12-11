@@ -33,7 +33,7 @@
     <img
       src="{{ member.image | relative_url | uri_escape }}"
       class="portrait-image"
-      alt="member portrait"
+      alt="{{ member.name | xml_escape }}"
       loading="lazy"
       {% if member.image_position %}
         style="object-position: {{ member.image_position }};"

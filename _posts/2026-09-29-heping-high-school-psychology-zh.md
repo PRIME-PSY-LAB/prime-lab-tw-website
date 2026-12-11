@@ -3,13 +3,14 @@ title: "和平高中宣講：認識心理系與東吳大學"
 lang: zh
 translation_key: heping-high-school-psychology
 permalink: /zh/2026/09/29/heping-high-school-psychology.html
-image: /images/blog/heping-high-school-20260929/20260929_112817.jpg
+image: /images/optimized/blog/heping-high-school-20260929/20260929_112817.webp
 author: Yen-Ju Chen
 tags:
   - 消息
   - 高中宣講
   - 心理學
   - 東吳大學
+seo_description: "陳彥儒走訪臺北市立和平高中，介紹心理學系與東吳大學，分享學科方向與校園宣講照片。"
 ---
 
 <!-- excerpt start -->
@@ -47,7 +48,7 @@ tags:
 謝謝和平高中的老師與同學，讓我有機會分享這次介紹。希望這場宣講能讓大家對心理學多一分理解，也帶著更清楚的問題，繼續探索適合自己的大學方向。
 
 {% include figure.html
-  image="/images/blog/heping-high-school-20260929/20260929_130450.jpg"
+  image="/images/optimized/blog/heping-high-school-20260929/20260929_130450.webp"
   caption="2026 年 9 月 29 日，與和平高中師生合影。"
   width="100%"
 %}

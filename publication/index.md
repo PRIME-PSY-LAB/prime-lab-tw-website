@@ -5,6 +5,7 @@ translation_key: publication
 nav:
   order: 2
   tooltip: Publications
+seo_description: "Browse PRIME Lab journal articles, conference abstracts, and preprints, with authors, publication dates, DOI links, and research topics."
 ---
 
 # {% include icon.html icon="fa-solid fa-book-open" %} Publications
@@ -63,7 +64,7 @@ The PRIME Lab studies how human perception transforms dynamic sensory input into
             <p class="pub-highlight-meta">
               {% if pub.authors %}
                 <span class="pub-highlight-authors">
-                  {{ pub.authors | join: ", " }}
+                  {{ pub.authors | prime_authors }}
                 </span>
               {% endif %}
               {% if pub.publisher %}
@@ -73,7 +74,7 @@ The PRIME Lab studies how human perception transforms dynamic sensory input into
               {% endif %}
               {% if pub.date %}
                 · <span class="pub-highlight-date">
-                  {{ pub.date | date: "%Y-%m-%d" }}
+                  {{ pub.date | publication_date: pub.date_precision }}
                 </span>
               {% endif %}
             </p>

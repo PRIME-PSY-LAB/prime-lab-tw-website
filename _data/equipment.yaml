@@ -11,7 +11,7 @@
       description_en: Wearable eye-tracking system for natural behavior, social interaction, and mobile visual-attention studies. The lab set includes the eye-tracking unit, corrective lenses, an external processing unit, and accessories for participant setup and recording workflows.
       description_zh: 穿戴式眼動測定系統，適合自然情境、社會互動與行動視覺注意研究。實驗室設備組包含眼動測定器、矯正鏡片、外部處理單元，以及受試者設定與紀錄流程所需配件。
       description_ja: 自然行動、社会的相互作用、移動中の視覚注意を調べるための装着型アイトラッキングシステムです。眼動計本体、補正レンズ、外部処理ユニット、参加者設定と記録に必要な付属品を含みます。
-      image: images/equipment/tobii-pro-glasses-3.webp
+      image: images/optimized/equipment/tobii-pro-glasses-3.webp
       link: https://www.tobii.com/products/eye-trackers/wearables/tobii-pro-glasses-3
     - name_en: Tobii Glasses 2 system
       name_zh: Tobii Glasses 2 系統
@@ -78,7 +78,7 @@
       description_en: Legacy Tobii devices retained for gaze-interaction prototypes, demonstrations, compatibility checks, and screen-based experiment setups.
       description_zh: 舊款 Tobii 眼動追蹤設備，可用於凝視互動原型、展示、相容性測試與螢幕式實驗架構。
       description_ja: 視線インタラクションのプロトタイプ、デモ、互換性確認、スクリーンベース実験の構築に使う旧世代 Tobii 機器です。
-      image: images/equipment/tobii-generic-eye-tracker.jpg
+      image: images/optimized/equipment/tobii-generic-eye-tracker.webp
       link: https://developer.tobiipro.com/tobiiprosdk/eyetrackercompatibility.html
     - name_en: FOVE eye-tracking VR headset
       name_zh: FOVE 眼動追蹤 VR 頭戴顯示器
@@ -170,7 +170,7 @@
       description_en: High-performance laptop for experiment control, data processing, and model development.
       description_zh: 高效能筆電，可用於實驗控制、資料處理與模型開發。
       description_ja: 実験制御、データ処理、モデル開発に用いる高性能ノートPCです。
-      image: images/equipment/msi-creator-m16.png
+      image: images/optimized/equipment/msi-creator-m16.webp
       link: https://us-store.msi.com/Creator-M16-B13VF-1241
     - name_en: SHARP SH930W AQUOS PHONE
       name_zh: SHARP SH930W AQUOS PHONE
@@ -197,7 +197,7 @@
       description_en: 35 W low-pressure sodium light.
       description_zh: 功率為 35 W 的低壓鈉燈。
       description_ja: 消費電力 35 W の低圧ナトリウムランプです。
-      image: images/equipment/low-pressure-sodium-35w.webp
+      image: images/optimized/equipment/low-pressure-sodium-35w.webp
     - name_en: Calibrite Display Pro HL
       name_zh: Calibrite Display Pro HL 螢幕校色器
       name_ja: Calibrite Display Pro HL ディスプレイキャリブレーター

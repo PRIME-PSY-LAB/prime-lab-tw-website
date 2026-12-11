@@ -9,6 +9,7 @@ tags:
   - grant
   - research
   - object recognition
+seo_description: "PRIME Lab announces approval of its NSTC object-recognition project, linking perceptual structure to semantic space through a human-centered computational framework."
 ---
 
 I am pleased to share that my NSTC research project was approved on April 20, 2026.

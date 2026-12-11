@@ -6,6 +6,7 @@ permalink: /ja/research/
 nav:
   order: 1
   tooltip: 研究方向、プロジェクト、研究環境
+seo_description: "PRIME Lab の視覚知覚、時間的分割、運動処理、物体認識、計算モデリングの研究テーマと共同研究、実験設備をご紹介します。"
 ---
 
 # {% include icon.html icon="fa-solid fa-wrench" %} 研究

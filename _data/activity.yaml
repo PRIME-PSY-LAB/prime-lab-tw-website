@@ -1,5 +1,5 @@
 research:
-  - image: "images/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
+  - image: "images/optimized/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
     title: "International seminar with Dr. Akira Sarodo"
     title_zh: "立命館大學佐良土晟博士來訪"
     title_ja: "立命館大学・佐良土晟博士の来訪"
@@ -10,7 +10,7 @@ research:
     link_zh: "/zh/2026/11/03/akira-sarodo-visual-adaptation.html"
     link_ja: "/ja/2026/11/03/akira-sarodo-visual-adaptation.html"
 
-  - image: "images/blog/heping-high-school-20260929/20260929_130450.jpg"
+  - image: "images/optimized/blog/heping-high-school-20260929/20260929_130450.webp"
     title: "Heping High School Outreach"
     title_zh: "和平高中宣講"
     title_ja: "和平高校での進学ガイダンス"
@@ -21,7 +21,7 @@ research:
     link_zh: "/zh/2026/09/29/heping-high-school-psychology.html"
     link_ja: "/ja/2026/09/29/heping-high-school-psychology.html"
 
-  - image: "images/blog/heping-high-school-20260929/20260929_112817.jpg"
+  - image: "images/optimized/blog/heping-high-school-20260929/20260929_112817.webp"
     title: "A Visit to Heping High School"
     title_zh: "走訪和平高中"
     title_ja: "和平高校を訪問"
@@ -32,12 +32,12 @@ research:
     link_zh: "/zh/2026/09/29/heping-high-school-psychology.html"
     link_ja: "/ja/2026/09/29/heping-high-school-psychology.html"
 
-  - image: "images/activity/apcv2026-poster-session.jpg"
+  - image: "images/optimized/activity/apcv2026-poster-session.webp"
     title: "APCV 2026 Poster Presentation"
     caption: "Yen-Ju Chen presented PRIME Lab research on temporal segmentation and cross-attribute integration."
     link: "/2026/07/01/apcv2026-auckland.html"
 
-  - image: "images/activity/ncku-ai-seminar-20260605.jpg"
+  - image: "images/optimized/activity/ncku-ai-seminar-20260605.webp"
     title: "NCKU Psychology Seminar"
     caption: "Invited seminar at the Department of Psychology, National Cheng Kung University: When AI Seems Omnipotent."
     link: "/2026/06/05/ncku-ai-vision-seminar.html"
@@ -47,21 +47,19 @@ research:
     caption: "Ziwei He presented our hierarchical motion study at VSS 2026."
     link: "/2026/05/19/vss2026-he-hierarchical-motion.html"
 
-  - image: "images/activity/demo_research_1.jpeg"
+  - image: "images/optimized/activity/demo_research_1.webp"
     title: "VSS 2024 Poster session"
     caption: "The doctoral student Yen-Ju was explaining the research at VSS 2024"
-    link: "/2025/11/01/tryhighglight-copy.html"
   
-  - image: "images/activity/demo_research_2.jpg"
+  - image: "images/optimized/activity/demo_research_2.webp"
     title: "VSS 2023 Poster session"
     caption: "The doctoral student Yen-Ju was explaining the research at VSS 2023"
 
 life:
-  - image: "images/activity/demo_life_1.jpg"
+  - image: "images/optimized/activity/demo_life_1.webp"
     title: "GRADUATE!!"
     caption: "Graduate for Yen-Ju passed the oral exam."
     
-  - image: "images/activity/demo_life_2.jpg"
+  - image: "images/optimized/activity/demo_life_2.webp"
     title: "Hiking Day"
     caption: "Good day for hiking."
-    link: "/blog/2024/10/hiking"

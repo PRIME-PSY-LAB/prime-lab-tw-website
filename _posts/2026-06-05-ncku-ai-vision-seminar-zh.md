@@ -3,7 +3,7 @@ title: 當 AI 看似無所不能：回到成大心理的 seminar
 lang: zh
 translation_key: ncku-ai-vision-seminar
 permalink: /zh/2026/06/05/ncku-ai-vision-seminar.html
-image: /images/activity/ncku-ai-seminar-20260605.jpg
+image: /images/optimized/activity/ncku-ai-seminar-20260605.webp
 author: Yen-Ju Chen
 highlight: true
 tags:
@@ -12,9 +12,10 @@ tags:
   - AI
   - 視知覺
   - 心理學
+seo_description: "陳彥儒受邀回到成功大學心理學系演講，從 AI 與人類視覺出發，討論心理學研究如何協助理解計算模型。"
 ---
 
-![受邀至成功大學心理學系進行 seminar]({{ "/images/activity/ncku-ai-seminar-20260605.jpg" | relative_url }})
+![受邀至成功大學心理學系進行 seminar]({{ "/images/optimized/activity/ncku-ai-seminar-20260605.webp" | relative_url }})
 
 很感謝以前碩士班的學弟良聖邀請，讓我有機會回到母校成功大學心理學系進行 seminar。重新站在成大心理的講台上，是一件很特別的事情。許多關於知覺、計算模型與心理學理論的問題，都是在這個地方慢慢被養成的；這次能帶著近幾年的研究回來分享，也像是把一段問題意識重新帶回它最早萌芽的地方。
 
@@ -28,7 +29,7 @@ tags:
 
 我的答案是否定的。高表現是一種工程成就，但不等於對人類認知的科學解釋。一個 benchmark 告訴我們，某個系統在特定目標與資料分布下可以解決一個任務；但它不會自動告訴我們，人類心智真正面對的是什麼問題、使用什麼表徵、又為什麼會形成這樣的機制。
 
-![Marr 的三個分析層次]({{ "/images/blog/ncku-ai-vision-seminar/slide-14-marr-three-levels.png" | relative_url }})
+![Marr 的三個分析層次]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-14-marr-three-levels.webp" | relative_url }})
 
 這個區分可以回到 Marr 的三層分析。完整的解釋不只問「系統有沒有成功」，還要問它在計算什麼、用什麼演算法與表徵完成，以及如何被實作在具體的物理或生物系統中。現代 AI 很容易讓我們把注意力放在實作與表現上：建立模型、餵入資料、最佳化結果。但心理學仍然需要追問另一個層次的問題：有機體到底試圖解決什麼問題？這個計算為什麼在它所處的世界中有意義？
 
@@ -46,9 +47,9 @@ tags:
 
 第二個例子則是把 AI 當成 **彈性的刺激生成器**。心理物理學中最困難的部分，常常不是測量行為，而是設計出能精準操弄變項、又避免混入混淆因素的刺激。當研究問題需要控制大量視覺元素之間的 pairwise temporal correlation 時，傳統的數學建構會很快遇到限制。機器學習式的刺激生成器，則能把刺激設計轉換成最佳化問題，讓我們產生原本難以構造的實驗材料。
 
-![以 feedforward generation 與 backward propagation loss 進行 AI 刺激生成]({{ "/images/blog/ncku-ai-vision-seminar/slide-47-feedforward-backward-loss.png" | relative_url }})
+![以 feedforward generation 與 backward propagation loss 進行 AI 刺激生成]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-47-feedforward-backward-loss.webp" | relative_url }})
 
-![Temporal grouping 研究中的行為結果]({{ "/images/blog/ncku-ai-vision-seminar/slide-49-temporal-grouping-results.png" | relative_url }})
+![Temporal grouping 研究中的行為結果]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-49-temporal-grouping-results.webp" | relative_url }})
 
 這和請 AI 直接「給答案」非常不同。在這裡，模型比較像是實驗儀器的一部分。它幫助我們製造新的觀察條件，讓原本難以測量的問題變得可以研究。但科學價值仍然來自人類研究者對問題的定義、對限制條件的設計，以及對結果意義的詮釋。
 
@@ -58,7 +59,7 @@ tags:
 
 科學拓展知識大致有兩條路。第一條路，是在既有框架中填補尚未發現的 potential knowledge：理論提出預測，實驗加以驗證，已知世界因此變大。第二條路，則是改變框架本身：創造新的測量、新的表徵，或新的操作化方式，讓原本 inaccessible 的問題變得可以研究。
 
-![從科學革命的角度理解問題框架的轉換]({{ "/images/blog/ncku-ai-vision-seminar/slide-60-expanding-knowledge-boundary.png" | relative_url }})
+![從科學革命的角度理解問題框架的轉換]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-60-expanding-knowledge-boundary.webp" | relative_url }})
 
 AI 在第一條路上已經非常強大。它可以搜尋、最佳化、近似與模擬。但第二條路仍然深刻地依賴人類研究者：我們必須決定什麼算是一個現象、什麼值得被測量、目前的語言缺少了什麼，以及怎樣的問題能讓不可見的東西變得可見。
 

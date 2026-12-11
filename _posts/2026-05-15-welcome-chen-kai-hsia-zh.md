@@ -11,6 +11,7 @@ tags:
   - 歡迎
   - 眼動追蹤
   - 遊戲研究
+seo_description: "PRIME Lab 歡迎夏晨愷加入，介紹其視覺知覺、眼動追蹤與遊戲相關研究興趣。"
 ---
 
 我們很高興歡迎夏晨愷加入 PRIME Lab。晨愷是東吳大學心理學系的大學部學生，對眼動追蹤研究與 gaming-related study 有興趣。

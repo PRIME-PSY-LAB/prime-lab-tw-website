@@ -184,7 +184,7 @@ def save_data(path, data):
 
 
 @log_cache
-@cache.memoize(name="manubot", expire=90 * (60 * 60 * 24))
+@cache.memoize(name="manubot-date-precision-v2", expire=90 * (60 * 60 * 24))
 def cite_with_manubot(_id):
     """
     generate citation data for source id with Manubot
@@ -237,6 +237,7 @@ def cite_with_manubot(_id):
     # date
     year = date_part(manubot, 0)
     if year:
+        citation["date_precision"] = "day" if date_part(manubot, 2) else "month" if date_part(manubot, 1) else "year"
         # fallbacks for month and day
         month = date_part(manubot, 1) or "1"
         day = date_part(manubot, 2) or "1"

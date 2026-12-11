@@ -2,7 +2,7 @@
 name: Chen-Kai Hsia
 lang: en
 translation_key: chen-kai-hsia
-image: images/PersonalPhoto/Chen-Kai-Hsia.jpg
+image: images/optimized/PersonalPhoto/Chen-Kai-Hsia.webp
 role: bs
 position: Undergraduate Student
 description: Undergraduate Student
@@ -12,6 +12,7 @@ card:
   affiliation: Soochow University, Taipei, Taiwan
 aliases:
   - 夏晨愷
+seo_description: "Chen-Kai Hsia is an undergraduate psychology student at Soochow University and a PRIME Lab member interested in perceptual psychology and human-computer interaction."
 ---
 
 <details class="collapse-block">

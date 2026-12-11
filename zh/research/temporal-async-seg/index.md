@@ -4,16 +4,23 @@ lang: zh
 translation_key: temporal-async-seg
 layout: project
 permalink: /zh/research/temporal-async-seg/
-image: /images/Research_Intro_image/temporal-async-seg/model_fit_plot.bmp
+image: /images/optimized/Research_Intro_image/temporal-async-seg/model_fit_plot.webp
 tags:
   - 運動知覺
   - 深度學習
   - 計算建模
   - 一階運動
   - 二階運動
+seo_description: "介紹時間同步與時間結構在視覺分割中的作用，包含 Journal of Vision 會議摘要、碩士論文及相關已發表研究，並標示來源與研究狀態。"
+research_status: "成果狀態：2021 與 2022 年的 Journal of Vision 項目為會議摘要，另包含碩士論文。相關時間相關性研究於 2025 年發表於 PLOS Computational Biology，屬另一篇正式期刊論文。"
+research_sources:
+  - label: "Journal of Vision (2021), abstract 2137"
+    url: https://doi.org/10.1167/jov.21.9.2137
+  - label: "Journal of Vision (2022), abstract 3830"
+    url: https://doi.org/10.1167/jov.22.14.3830
+  - label: "PLOS Computational Biology (2025)"
+    url: https://doi.org/10.1371/journal.pcbi.1013001
 ---
-
-# 視覺分割中的時間同步與結構
 
 視覺系統如何利用**時間**來判斷哪些元素屬於同一個群組？在這條研究線中，我們結合**分割作業**、**common-fate motion displays**，以及**同步偵測 / 分組典範**，拆解兩個關鍵的時間線索：
 
@@ -90,10 +97,10 @@ tags:
 ## 出版與論文
 
 - **Chen, Y.-J., & Huang, P.-C. (2021).** Temporal synchrony accompany with structure cue is more effective in the segmentation task. *Journal of Vision, 21*(9), 2137.  
-  DOI: 10.1167/jov.21.9.2137
+  DOI: [10.1167/jov.21.9.2137](https://doi.org/10.1167/jov.21.9.2137)
 
 - **Chen, Y.-J., & Huang, P.-C. (2022).** Generalized form of common fate: Evidence of structure dominance effect. *Journal of Vision, 22*(14), 3830.  
-  DOI: 10.1167/jov.22.14.3830
+  DOI: [10.1167/jov.22.14.3830](https://doi.org/10.1167/jov.22.14.3830)
 
 - **Chen, Y.-J. (2022).** *Temporal structure does not trump temporal synchrony in low temporal frequency: Implication and its potential interpretation.* Master’s thesis, National Cheng Kung University, Department of Psychology.
 

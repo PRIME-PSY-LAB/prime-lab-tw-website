@@ -11,9 +11,12 @@ tags:
   - generative models
   - computational modeling
   - NSTC
+seo_description: "An NSTC-approved research plan connecting perceptual structure and semantic space through psychophysics, generative stimulus control, and computational object-recognition models."
+research_status: "Approved research plan: the lab announced NSTC approval on April 20, 2026. The research lines and expected contributions below describe planned work, not completed findings."
+research_sources:
+  - label: "PRIME Lab — NSTC approval announcement"
+    url: /2026/04/20/nstc-project-approved.html
 ---
-
-# From Perceptual Structure to Semantic Space
 
 Humans recognize objects rapidly in visual environments that are unstable, dynamic, and noisy. A friend can be recognized across the street, a key can be selected from a cluttered keychain, and a falling cup can be identified quickly enough to guide action. These everyday abilities appear effortless, but they require the visual system to transform continuously changing image signals into stable and meaningful object representations.
 

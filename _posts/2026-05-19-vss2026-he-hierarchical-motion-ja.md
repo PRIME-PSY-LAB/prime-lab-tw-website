@@ -11,6 +11,7 @@ tags:
   - 視知覚
   - 運動知覚
   - 階層的運動
+seo_description: "Ziwei He が VSS 2026 で階層的運動知覚の共同研究を発表しました。ポスターのテーマ、共同研究者、会場写真をご紹介します。"
 ---
 
 ![VSS 2026 で階層的運動知覚のポスターを発表する Ziwei He]({{ "/images/activity/vss2026-he-poster-session.jpg" | relative_url }})
@@ -19,7 +20,7 @@ tags:
 
 [VSS 2026 ポスターをダウンロード]({{ "/assets/posters/vss2026-he-hierarchical-motion-poster.pdf" | relative_url }})
 
-![VSS 2026 ポスターのプレビュー]({{ "/images/blog/vss2026-he-hierarchical-motion/poster-preview.png" | relative_url }})
+![VSS 2026 ポスターのプレビュー]({{ "/images/optimized/blog/vss2026-he-hierarchical-motion/poster-preview.webp" | relative_url }})
 
 この研究は、一見単純ですが重要な問いから始まります。複数の入れ子状の運動階層があるとき、どの階層が相対運動の知覚を形づくるのでしょうか。日常の運動は、単一のベクトルとして知覚されることはほとんどありません。歩く人を見るとき、身体全体の移動があり、手足は身体に対して動き、さらに局所的な要素は大きな物体の中に含まれています。視覚系は「何が動いているか」だけでなく、「何を参照枠として使うか」を決める必要があります。
 

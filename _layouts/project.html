@@ -9,6 +9,15 @@ Hero 區塊：如果 page.image 有設，就當背景；沒有就只是留白分
 
 <h1 class="center">{{ page.title }}</h1>
 
+{% if page.research_status %}
+<p class="project-status">{{ page.research_status | xml_escape }}</p>
+<ul class="project-sources">
+  {% for source in page.research_sources %}
+  <li><a href="{{ source.url | relative_url }}">{{ source.label | xml_escape }}</a></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
 {%- comment -%}
 簡短 summary（可選）—— 來自 front matter 的 summary
 {%- endcomment -%}
@@ -34,7 +43,7 @@ Hero 區塊：如果 page.image 有設，就當背景；沒有就只是留白分
 {% include section.html %}
 
 <p class="center">
-  <a href="{{ '/research/' | relative_url }}">
-    ← Back to Research
+  <a href="{% if page.lang == 'zh' %}{{ '/zh/research/' | relative_url }}{% elsif page.lang == 'ja' %}{{ '/ja/research/' | relative_url }}{% else %}{{ '/research/' | relative_url }}{% endif %}">
+    {% if page.lang == 'zh' %}← 返回研究頁{% elsif page.lang == 'ja' %}← 研究一覧へ{% else %}← Back to Research{% endif %}
   </a>
 </p>

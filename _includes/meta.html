@@ -1,103 +1,31 @@
-{% assign filename = page.path | split: "/" | last %}
-{% if page.name and page.name != filename %}
-  {% assign title = page.name %}
-{% elsif page.title %}
-  {% assign title = page.title %}
-{% else %}
-  {% assign title = nil %}
-{% endif %}
-
-{% assign title = title | xml_escape %}
-
-{% assign fulltitle = "" | split: "," %}
-{% if title and title != "" %}
-  {% assign fulltitle = fulltitle | push: title %}
-{% endif %}
-{% if site.title and site.title != "" %}
-  {% assign fulltitle = fulltitle | push: site.title %}
-{% endif %}
-{% assign fulltitle = fulltitle | join: " | " %}
-
-{% assign subtitle = site.subtitle %}
-
-{% assign description = page.description | default: site.description %}
-{% if site.subtitle %}
-  {% capture description -%}
-    {{ site.subtitle }}. {{ description }}
-  {%- endcapture %}
-{% endif %}
-{% capture url -%}
-  {{ site.url }}{{ site.baseurl }}
-{%- endcapture %}
-
-{% assign description = description | xml_escape %}
-
-{% assign png = "images/icon.png" | file_exists %}
-{% assign jpg = "images/icon.jpg" | file_exists %}
-{% assign icon = png | default: jpg | relative_url %}
-
-{% assign jpg = "images/share.jpg" | file_exists %}
-{% assign png = "images/share.png" | file_exists %}
-{% assign share = jpg | default: png | relative_url %}
-
-{% assign published = page.date | date_to_xmlschema %}
-{% assign updated = page.last_modified_at | date_to_xmlschema %}
-
-{% assign feed = "feed.xml" | absolute_url %}
-
+{% assign seo = page | prime_seo %}
 <meta name="viewport" content="width=device-width, initial-scale=1">
-
-<title>{{ fulltitle }}</title>
-
-<link rel="icon" href="{{ icon }}">
-
-<meta name="title" content="{{ title }}">
-<meta name="description" content="{{ description }}">
-
-<meta property="og:title" content="{{ title }}">
-<meta property="og:site_title" content="{{ site.title | xml_escape }}">
-<meta property="og:description" content="{{ description }}">
-<meta property="og:url" content="{{ url }}">
-<meta property="og:image" content="{{ share }}">
-<meta property="og:locale" content="{% if page.lang == "zh" %}zh_TW{% else %}en_US{% endif %}">
-
-<meta property="twitter:title" content="{{ title }}">
-<meta property="twitter:description" content="{{ description }}">
-<meta property="twitter:url" content="{{ url }}">
-<meta property="twitter:card" content="summary_large_image">
-<meta property="twitter:image" content="{{ share }}">
-
-{% if page.author %}
-  <meta name="author" content="{{ page.author | xml_escape }}">
-  <meta property="og:type" content="article">
-  <meta property="og:updated_time" content="{{ updated }}">
-  <meta property="article:published_time" content="{{ published }}">
-  <meta property="article:modified_time" content="{{ updated }}">
-  <meta name="revised" content="{{ updated }}">
+<title>{{ seo.title | xml_escape }}</title>
+<link rel="icon" href="{{ '/images/icon-192.png' | relative_url }}">
+<link rel="canonical" href="{{ seo.canonical | xml_escape }}">
+{% for alternate in seo.alternates %}
+<link rel="alternate" hreflang="{{ alternate.lang }}" href="{{ alternate.url | xml_escape }}">
+{% endfor %}
+<meta name="description" content="{{ seo.description | xml_escape }}">
+{% if page.robots %}<meta name="robots" content="{{ page.robots | xml_escape }}">{% endif %}
+<meta property="og:title" content="{{ seo.title | xml_escape }}">
+<meta property="og:site_name" content="{{ site.data.seo.name | xml_escape }}">
+<meta property="og:description" content="{{ seo.description | xml_escape }}">
+<meta property="og:url" content="{{ seo.canonical | xml_escape }}">
+<meta property="og:image" content="{{ seo.image | xml_escape }}">
+<meta property="og:locale" content="{{ seo.locale }}">
+<meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta name="twitter:title" content="{{ seo.title | xml_escape }}">
+<meta name="twitter:description" content="{{ seo.description | xml_escape }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ seo.image | xml_escape }}">
+{% if page.author %}<meta name="author" content="{{ page.author | xml_escape }}">{% endif %}
+<script type="application/ld+json">{{ seo.schema | jsonify | replace: '<', '\u003c' }}</script>
+{% assign header_image = page.header | default: site.header %}
+{% if page.header %}
+<link rel="preload" as="image" href="{{ header_image | relative_url }}" fetchpriority="high">
 {% else %}
-  <meta property="og:type" content="website">
+<link rel="preload" as="image" href="{{ '/images/optimized/background-960.webp' | relative_url }}" media="(max-width: 700px)" fetchpriority="high">
+<link rel="preload" as="image" href="{{ header_image | relative_url }}" media="(min-width: 701px)" fetchpriority="high">
 {% endif %}
-
-<script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    {% if page.author %}
-      "@type": "BlogPosting",
-      "author": { "@type": "Person", "name": "{{ title }}" },
-      "datePublished": "{{ published }}",
-      "dateModified": "{{ updated }}",
-    {% else %}
-      "@type": "WebSite",
-    {% endif %}
-    "name": "{{ title }}",
-    "description": "{{ description }}",
-    "headline": "{{ title }}",
-    "publisher": {
-      "@type": "Organization",
-      "logo": { "@type": "ImageObject", "url": "{{ icon }}" }
-    },
-    "url": "{{ url }}"
-  }
-</script>
-
-<link rel="alternate" type="application/rss+xml" href="{{ feed }}">
+<link rel="alternate" type="application/rss+xml" href="{{ 'feed.xml' | absolute_url }}">

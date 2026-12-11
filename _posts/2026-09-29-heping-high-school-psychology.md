@@ -2,13 +2,14 @@
 title: "Introducing Psychology and Soochow University at Heping High School"
 lang: en
 translation_key: heping-high-school-psychology
-image: /images/blog/heping-high-school-20260929/20260929_112817.jpg
+image: /images/optimized/blog/heping-high-school-20260929/20260929_112817.webp
 author: Yen-Ju Chen
 tags:
   - news
   - outreach
   - psychology
   - Soochow University
+seo_description: "Yen-Ju Chen visits Taipei Municipal Heping High School to introduce psychology and Soochow University, with photos from the academic outreach visit."
 ---
 
 <!-- excerpt start -->
@@ -46,7 +47,7 @@ These examples were an invitation to imagine university life in more concrete te
 Thank you to the teachers and students at Heping High School for the opportunity to share this introduction. I hope the talk gave students a clearer view of psychology and useful questions to carry into their own decisions about university.
 
 {% include figure.html
-  image="/images/blog/heping-high-school-20260929/20260929_130450.jpg"
+  image="/images/optimized/blog/heping-high-school-20260929/20260929_130450.webp"
   caption="A group photo with teachers and students at Heping High School on September 29, 2026."
   width="100%"
 %}

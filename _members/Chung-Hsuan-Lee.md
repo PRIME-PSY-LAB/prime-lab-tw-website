@@ -12,6 +12,7 @@ card:
   affiliation: Soochow University, Taipei, Taiwan
 aliases:
   - 李仲軒
+seo_description: "Chung-Hsuan Lee is an undergraduate psychology student at Soochow University and a PRIME Lab member interested in experimental psychology, human behavior, and data analysis."
 ---
 
 <details class="collapse-block">

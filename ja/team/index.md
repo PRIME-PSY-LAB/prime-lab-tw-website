@@ -6,6 +6,7 @@ permalink: /ja/team/
 nav:
   order: 3
   tooltip: 研究室メンバー
+seo_description: "東呉大学心理学科 PRIME Lab の主宰者、大学院生、共同研究者をご紹介します。各メンバーの経歴と研究関心をご覧いただけます。"
 ---
 
 # {% include icon.html icon="fa-solid fa-users" %} メンバー

@@ -6,6 +6,7 @@ permalink: /zh/research/
 nav:
   order: 1
   tooltip: 研究方向、計畫與實驗環境
+seo_description: "了解 PRIME Lab 的視覺知覺、時間分割、運動處理、物件辨識與計算建模研究，查看各研究主題、合作計畫及實驗設備。"
 ---
 
 # {% include icon.html icon="fa-solid fa-wrench" %} 研究

@@ -10,6 +10,7 @@ tags:
   - welcome
   - eye tracking
   - gaming
+seo_description: "PRIME Lab welcomes Chen-Kai Hsia and introduces his interests in visual perception, eye tracking, and gaming-related research."
 ---
 
 We are happy to welcome Chen-Kai Hsia to PRIME Lab. Chen-Kai is an undergraduate student in the Department of Psychology at Soochow University, and he is interested in eye-tracking research and gaming-related studies.

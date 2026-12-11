@@ -2,7 +2,7 @@
 title: "International research in the classroom: a visit from Dr. Akira Sarodo"
 lang: en
 translation_key: akira-sarodo-visual-adaptation
-image: /images/blog/akira-sarodo-20261103/seminar-audience.jpg
+image: /images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp
 author: Yen-Ju Chen
 highlight: true
 tags:
@@ -10,6 +10,7 @@ tags:
   - international exchange
   - visual perception
   - Soochow University
+seo_description: "Dr. Akira Sarodo visits Soochow University and PRIME Lab, bringing international research on visual adaptation into the classroom and academic exchange."
 ---
 
 <!-- excerpt start -->
@@ -17,8 +18,8 @@ On November 3, 2026, the Department of Psychology at Soochow University welcomed
 <!-- excerpt end -->
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/seminar-audience.jpg"
-  link="/images/blog/akira-sarodo-20261103/seminar-audience.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp"
   caption="Psychology students attend the English-language seminar in Room C301."
   width="100%"
 %}
@@ -40,15 +41,15 @@ A second experiment with a larger sample found that 60 Hz adaptation reduced the
 <div class="seminar-photo-grid">
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/research-presentation.jpg"
-  link="/images/blog/akira-sarodo-20261103/research-presentation.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/research-presentation.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/research-presentation.webp"
   caption="Dr. Sarodo explains the experimental design and results of the visual adaptation study."
   width="100%"
 %}
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/classroom-view.jpg"
-  link="/images/blog/akira-sarodo-20261103/classroom-view.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/classroom-view.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/classroom-view.webp"
   caption="A view of the speaker and presentation from the back of the classroom."
   width="100%"
 %}
@@ -62,8 +63,8 @@ The visit gave Soochow psychology students a chance to hear directly from a rese
 We thank Dr. Sarodo for visiting and sharing his work, and the students and faculty who joined the seminar.
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
   caption="Adults, from left to right: the department chair, Dr. Akira Sarodo, Yen-Ju Chen and a fellow visiting scholar."
   width="100%"
 %}
@@ -73,15 +74,15 @@ We thank Dr. Sarodo for visiting and sharing his work, and the students and facu
 <div class="seminar-photo-grid seminar-photo-grid--portraits">
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
   caption="Visiting scholars with faculty from Soochow Psychology."
   width="100%"
 %}
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
   caption="Another view of the group photograph during the visit."
   width="100%"
 %}
@@ -93,8 +94,8 @@ We thank Dr. Sarodo for visiting and sharing his work, and the students and facu
 <summary>Seminar poster: title and speaker profile</summary>
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/seminar-poster.jpg"
-  link="/images/blog/akira-sarodo-20261103/seminar-poster.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/seminar-poster.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/seminar-poster.webp"
   caption="Poster for the Department of Psychology seminar on November 3, 2026."
   width="100%"
 %}

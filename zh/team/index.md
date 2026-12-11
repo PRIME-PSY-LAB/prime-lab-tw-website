@@ -6,6 +6,7 @@ permalink: /zh/team/
 nav:
   order: 3
   tooltip: 實驗室成員
+seo_description: "認識東吳大學心理學系 PRIME Lab 主持人、研究生與合作夥伴，查看成員的學經歷、研究興趣與個人介紹。"
 ---
 
 # {% include icon.html icon="fa-solid fa-users" %} 團隊

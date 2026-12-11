@@ -3,7 +3,7 @@ name: 夏晨愷
 lang: zh
 translation_key: chen-kai-hsia
 permalink: /zh/members/chen-kai-hsia/
-image: images/PersonalPhoto/Chen-Kai-Hsia.jpg
+image: images/optimized/PersonalPhoto/Chen-Kai-Hsia.webp
 role: bs
 position: 大學部學生
 description: 心理學系在學
@@ -13,6 +13,7 @@ card:
   affiliation: 東吳大學，臺北，臺灣
 aliases:
   - Chen-Kai Hsia
+seo_description: "夏晨愷為東吳大學心理學系大學生與 PRIME Lab 成員，研究興趣為知覺心理學及人機互動。查看個人介紹與學歷背景。"
 ---
 
 <details class="collapse-block">

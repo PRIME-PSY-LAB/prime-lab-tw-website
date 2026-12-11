@@ -5,6 +5,7 @@ translation_key: team
 nav:
   order: 3
   tooltip: About our team
+seo_description: "Meet PRIME Lab members at Soochow University and collaborators, including the principal investigator and graduate students, with research interests and profiles."
 ---
 
 # {% include icon.html icon="fa-solid fa-users" %}Team

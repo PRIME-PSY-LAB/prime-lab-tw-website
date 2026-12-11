@@ -1,9 +1,12 @@
 # site properties and page defaults
 title: Perceptual Representation and InforMation modEling Lab
+url: https://www.prime-psy-lab.com
+canonical_url: https://www.prime-psy-lab.com
+baseurl: ""
 subtitle: 
 description: Delve into the mind, depict with the beauty of math.
-header: images/background.jpg
-footer: images/background.jpg
+header: images/optimized/background.webp
+footer: images/optimized/background.webp
 proofer: false
 
 # site social media and other links
@@ -78,6 +81,9 @@ include:
 
 # force jekyll to exclude certain files/folders
 exclude:
+  - _research_intro/template
+  - tmp
+  - codex-static-server.err.log
   - README.md
   - LICENSE.md
   - CITATION.cff

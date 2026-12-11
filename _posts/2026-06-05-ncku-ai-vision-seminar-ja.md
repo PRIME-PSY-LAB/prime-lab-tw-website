@@ -3,7 +3,7 @@ title: AI が万能に見える時代に：成大心理学科での seminar
 lang: ja
 translation_key: ncku-ai-vision-seminar
 permalink: /ja/2026/06/05/ncku-ai-vision-seminar.html
-image: /images/activity/ncku-ai-seminar-20260605.jpg
+image: /images/optimized/activity/ncku-ai-seminar-20260605.webp
 author: Yen-Ju Chen
 highlight: true
 tags:
@@ -12,9 +12,10 @@ tags:
   - AI
   - 視知覚
   - 心理学
+seo_description: "Yen-Ju Chen が成功大学心理学科で招待講演を行い、AI、人間の視覚、心理学による計算モデルの理解について議論しました。"
 ---
 
-![国立成功大学心理学科での invited seminar]({{ "/images/activity/ncku-ai-seminar-20260605.jpg" | relative_url }})
+![国立成功大学心理学科での invited seminar]({{ "/images/optimized/activity/ncku-ai-seminar-20260605.webp" | relative_url }})
 
 大学院時代の後輩である Liang-Sheng さんから招待をいただき、母校である国立成功大学心理学科で seminar を行いました。成大心理の教室に戻り、自分の研究を話すことはとても特別な経験でした。知覚、計算モデル、心理学理論に関する私の問いの多くは、この場所で少しずつ形になっていったからです。
 
@@ -28,7 +29,7 @@ tags:
 
 私の答えは、必要である、というものです。高い性能は工学的な成果ですが、それだけでは人間の認知を説明したことにはなりません。ベンチマークは、あるシステムが特定の目的関数とデータ分布のもとで課題を解けることを示します。しかし、それは人間の心がどの問題を解いているのか、どの表象を使っているのか、なぜそのようなメカニズムになったのかを自動的に教えてくれるわけではありません。
 
-![Marr の三つの分析レベル]({{ "/images/blog/ncku-ai-vision-seminar/slide-14-marr-three-levels.png" | relative_url }})
+![Marr の三つの分析レベル]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-14-marr-three-levels.webp" | relative_url }})
 
 この区別は Marr の三つの分析レベルに近いものです。十分な説明には、計算上の目的、アルゴリズムと表象、そして物理的な実装が必要です。現在の AI は、実装と性能に私たちの注意を向けがちです。モデルを作り、データを与え、性能を評価する。しかし心理学は別の問いを持ち続ける必要があります。生物は何を計算しようとしているのか。その計算は、その生物が生きる世界の中でなぜ意味を持つのか。
 
@@ -46,9 +47,9 @@ tags:
 
 二つ目は、AI を **柔軟な刺激生成器** として使う例です。心理物理学では、行動を測定することよりも、意図した変数だけを操作し、交絡を避けた刺激を作ることの方が難しい場合があります。多くの視覚要素間の pairwise temporal correlation を制御しようとすると、従来の数学的構成ではすぐに限界が現れます。機械学習を用いた生成器は、刺激設計を最適化問題として扱うことで、従来は作りにくかった実験刺激を生み出すことができます。
 
-![Feedforward generation と backward propagation loss による AI 刺激生成]({{ "/images/blog/ncku-ai-vision-seminar/slide-47-feedforward-backward-loss.png" | relative_url }})
+![Feedforward generation と backward propagation loss による AI 刺激生成]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-47-feedforward-backward-loss.webp" | relative_url }})
 
-![Temporal grouping 研究の行動結果]({{ "/images/blog/ncku-ai-vision-seminar/slide-49-temporal-grouping-results.png" | relative_url }})
+![Temporal grouping 研究の行動結果]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-49-temporal-grouping-results.webp" | relative_url }})
 
 ここでの AI は「答えを出す機械」ではありません。むしろ実験装置の一部です。AI は、新しい観察条件を作ることで、これまで測りにくかった問いを研究可能にします。それでも科学的価値は、人間の研究者が問いを定義し、制約を設計し、結果の意味を解釈することから生まれます。
 
@@ -58,7 +59,7 @@ tags:
 
 科学は二つの方向で知識を広げます。一つは、既存の枠組みの中で potential knowledge を埋めることです。理論が予測し、実験が検証し、既知の世界が広がる。もう一つは、枠組みそのものを変えることです。新しい測定、新しい表象、新しい操作化によって、これまで inaccessible だった問いを研究可能にする。
 
-![科学革命と問題設定の変化]({{ "/images/blog/ncku-ai-vision-seminar/slide-60-expanding-knowledge-boundary.png" | relative_url }})
+![科学革命と問題設定の変化]({{ "/images/optimized/blog/ncku-ai-vision-seminar/slide-60-expanding-knowledge-boundary.webp" | relative_url }})
 
 AI は前者において非常に強力です。探索、最適化、近似、シミュレーションを大規模に行うことができます。しかし後者は、依然として人間の研究者に深く依存しています。何を現象とみなすのか。何を測るべきなのか。現在の言語には何が欠けているのか。どのような問いを立てれば、見えなかったものが見えるようになるのか。
 

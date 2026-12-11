@@ -13,6 +13,7 @@ card:
   affiliation: 東呉大学，台北，台湾
 aliases:
   - Chung-Hsuan Lee
+seo_description: "Chung-Hsuan Lee は東呉大学心理学科の学部生で PRIME Lab のメンバーです。実験心理学、人間行動、データ分析に関心があります。"
 ---
 
 <details class="collapse-block">

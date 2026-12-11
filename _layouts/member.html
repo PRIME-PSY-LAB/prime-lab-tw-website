@@ -2,6 +2,8 @@
 layout: default
 ---
 
+<h1>{{ page.name | xml_escape }}</h1>
+
 {% capture floatcontent %}
 
 {% include portrait.html lookup=page.slug %}
@@ -38,12 +40,12 @@ layout: default
 %}
 
 {% capture search -%}
-  publication/?search={% for alias in aliases %}"{{ alias }}" {% endfor %}
+  {% if page.lang == "zh" %}/zh/{% elsif page.lang == "ja" %}/ja/{% else %}/{% endif %}publication/?search={% for alias in aliases %}"{{ alias }}" {% endfor %}
 {%- endcapture %}
 
 <p class="center">
   <a href="{{ search | relative_url | uri_escape }}">
-    Search for {{ page.name | default: page.title }}'s papers on the Research page
+    {% if page.lang == 'zh' %}搜尋 {{ page.name }} 的發表成果{% elsif page.lang == 'ja' %}{{ page.name }} の論文を検索{% else %}Search publications by {{ page.name }}{% endif %}
   </a>
 </p>
 

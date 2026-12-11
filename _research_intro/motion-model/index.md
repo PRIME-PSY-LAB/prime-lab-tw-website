@@ -11,9 +11,16 @@ tags:
   - computational modeling
   - first-order motion
   - second-order motion
+seo_description: "A dual-pathway computational model of human visual motion, linking trainable motion-energy sensing and recurrent integration. Includes published work and DOI sources."
+research_status: "Published research: this overview describes the Nature Machine Intelligence article and related preprint and conference abstracts. The sources distinguish the peer-reviewed article from earlier versions."
+research_sources:
+  - label: "Nature Machine Intelligence (2025)"
+    url: https://doi.org/10.1038/s42256-025-01068-w
+  - label: "arXiv (2023)"
+    url: https://arxiv.org/abs/2305.09156
+  - label: "Journal of Vision (2024), abstract 374"
+    url: https://doi.org/10.1167/jov.24.10.374
 ---
-
-# Machine learning modelling for multi-order human visual motion processing
 
 This project develops a biologically inspired motion perception model that
 can process both **first-order** (luminance-based) and **higher-order**
@@ -140,7 +147,7 @@ In this project we:
 ## Figure
 
 
-![Dual-pathway motion perception model]({{'/images/Research_Intro_image/motion-model/image.png'|relative_url}})
+![Dual-pathway motion perception model]({{'/images/optimized/Research_Intro_image/motion-model/image.webp'|relative_url}})
 ![Some fantastic model output]({{'/images/Research_Intro_image/motion-model/modeldemo.gif'|relative_url}})
 
 *Figure. Overview of the two-stage dual-pathway motion model. Stage I
@@ -155,21 +162,21 @@ network to infer object motion and segment moving objects.*
 Sun, Z., **Chen, Y.-J.**, Yang, Y.-H., Li, Y., & Nishida, S.
 Machine learning modelling for multi-order human visual motion
 processing. Nature Machine Intelligence, 2025.
-DOI: 10.1038/s42256-025-01068-w
+DOI: [10.1038/s42256-025-01068-w](https://doi.org/10.1038/s42256-025-01068-w)
 
 Sun, Z., **Chen, Y.-J.**, Yang, Y.-H., & Nishida, S.
 Modelling Human Visual Motion Processing with Trainable Motion Energy
 Sensing and a Self-attention Network. arXiv:2305.09156, 2023.
-DOI: 10.48550/arXiv.2305.09156
+DOI: [10.48550/arXiv.2305.09156](https://doi.org/10.48550/arXiv.2305.09156)
 
 Sun, Z., **Chen, Y.-J.**, Yang, Y.-H., & Nishida, S.
 Modeling of Human Motion Perception Mechanism: A Simulation based on
 Deep Neural Network and Attention Transformer. Journal of Vision,
 23(9), 4894, 2023.
-DOI: 10.1167/jov.23.9.4894
+DOI: [10.1167/jov.23.9.4894](https://doi.org/10.1167/jov.23.9.4894)
 
 Sun, Z., **Chen, Y.-J.**, Yang, Y.-H., & Nishida, S.
 Acquisition of second-order motion perception by learning to recognize
 the motion of objects made by non-diffusive materials. Journal of
 Vision, 24(10), 374, 2024.
-DOI: 10.1167/jov.24.10.374
+DOI: [10.1167/jov.24.10.374](https://doi.org/10.1167/jov.24.10.374)

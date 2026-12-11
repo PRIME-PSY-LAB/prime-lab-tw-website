@@ -1,0 +1,22 @@
+name: Perceptual Representation and InforMation modEling Lab
+alternate_names: [PRIME Lab, 知覺表徵與資訊建模實驗室, 知覺表徵與建模實驗室, 知覚表現・情報モデリング研究室]
+email: prime.lab.tw@gmail.com
+address: 臺北市士林區臨溪路70號，東吳大學心理學系 F206
+department_url: https://web-ch.scu.edu.tw/psy/
+faculty_url: https://web-ch.scu.edu.tw/psy/teacher_resume/3983
+languages:
+  en:
+    code: en
+    locale: en_US
+    name: PRIME Lab
+    description: PRIME Lab at Soochow University studies visual perception, temporal processing, and computational models of human vision. Led by Yen-Ju Chen.
+  zh:
+    code: zh-Hant
+    locale: zh_TW
+    name: 知覺表徵與資訊建模實驗室
+    description: 東吳大學心理學系知覺表徵與資訊建模實驗室（PRIME Lab），由陳彥儒主持，結合心理物理實驗、計算建模與機器學習，研究視覺知覺及時間資訊處理。
+  ja:
+    code: ja
+    locale: ja_JP
+    name: 知覚表現・情報モデリング研究室
+    description: 東呉大学心理学科の PRIME Lab。Yen-Ju Chen のもと、心理物理実験、計算モデリング、機械学習を用いて視覚知覚と時間情報処理を研究しています。

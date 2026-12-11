@@ -4,7 +4,7 @@
     overlay.className = 'activity-lightbox-overlay';
     overlay.innerHTML =
       '<div class="activity-lightbox-inner">' +
-      '  <img class="activity-lightbox-image" src="" alt="">' +
+      '  <img class="activity-lightbox-image" alt="">' +
       '  <button class="activity-lightbox-close" aria-label="Close">&times;</button>' +
       '</div>';
 

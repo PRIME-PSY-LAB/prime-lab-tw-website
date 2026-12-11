@@ -3,13 +3,14 @@ title: "和平高校で心理学科と東呉大学を紹介"
 lang: ja
 translation_key: heping-high-school-psychology
 permalink: /ja/2026/09/29/heping-high-school-psychology.html
-image: /images/blog/heping-high-school-20260929/20260929_112817.jpg
+image: /images/optimized/blog/heping-high-school-20260929/20260929_112817.webp
 author: Yen-Ju Chen
 tags:
   - ニュース
   - 高校訪問
   - 心理学
   - 東呉大学
+seo_description: "Yen-Ju Chen が台北市立和平高校を訪れ、心理学と東呉大学を紹介しました。学術アウトリーチの様子を写真とともに記録します。"
 ---
 
 <!-- excerpt start -->
@@ -47,7 +48,7 @@ tags:
 今回の機会をくださった和平高校の先生方と生徒の皆さんに感謝します。心理学への理解を深め、自分に合った進学先を考えるための問いを持ち帰っていただければ幸いです。
 
 {% include figure.html
-  image="/images/blog/heping-high-school-20260929/20260929_130450.jpg"
+  image="/images/optimized/blog/heping-high-school-20260929/20260929_130450.webp"
   caption="2026 年 9 月 29 日、和平高校の先生方・生徒の皆さんとの集合写真。"
   width="100%"
 %}

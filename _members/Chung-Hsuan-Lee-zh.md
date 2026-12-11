@@ -13,6 +13,7 @@ card:
   affiliation: 東吳大學，臺北，臺灣
 aliases:
   - Chung-Hsuan Lee
+seo_description: "李仲軒為東吳大學心理學系大學生與 PRIME Lab 成員，關注實驗心理學、人類行為與資料分析。查看學歷背景及研究興趣。"
 ---
 
 <details class="collapse-block">

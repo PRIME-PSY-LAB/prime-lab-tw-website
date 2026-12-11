@@ -6,6 +6,7 @@ nav:
   order: 5
   tooltip: lab research, activity gallery
 permalink: /activity/
+seo_description: "View PRIME Lab photos from academic conferences, invited talks, research exchanges, and lab life, with captions and related articles."
 ---
 
 # {% include icon.html icon="fa-solid fa-soccer-ball" %}Activity

@@ -15,6 +15,7 @@ card:
 aliases:
   - 林子捷
   - Tzu-Chieh Lin
+seo_description: "Tzu-Chieh Lin is a psychology master’s student at Soochow University with a bachelor’s degree from Chung Yuan Christian University. Interests include UX, HCI, and interface design."
 ---
 
 I am Tzu-Chieh Lin, a master's student in the Industrial and Applied Psychology track of the Department of Psychology at Soochow University. I am interested in user experience (UX), human-computer interaction (HCI), and interface design. Through psychological research methods, I hope to gain a deeper understanding of users' needs and apply the findings to the design of products and services. In my free time, I enjoy watching TV series and crocheting.

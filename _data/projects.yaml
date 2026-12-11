@@ -88,7 +88,7 @@
 - title: Temporal synchrony and structure in visual segmentation
   subtitle: When does temporal structure trump synchrony?
   group: Past
-  image: images/Research_Intro_image/temporal-async-seg/model_fit_plot.bmp
+  image: images/optimized/Research_Intro_image/temporal-async-seg/model_fit_plot.webp
   link: /research/temporal-async-seg/
   authors:
     - Yen-Ju Chen
@@ -108,7 +108,7 @@
 - title: Comorbidity Network of Physical and Mental Disorders
   subtitle: Network modeling of multi-disease interactions
   group: Past
-  image: images/Research_Intro_image/comorbidity-network/IMG1.png
+  image: images/optimized/Research_Intro_image/comorbidity-network/IMG1.webp
   link: /research/comorbidity-network/
   participants:
     - name: Yen-Ju Chen

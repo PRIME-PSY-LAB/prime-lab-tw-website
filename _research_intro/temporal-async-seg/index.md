@@ -11,9 +11,16 @@ tags:
   - computational modeling
   - first-order motion
   - second-order motion
+seo_description: "Research on temporal synchrony and structure in visual segmentation, including Journal of Vision conference abstracts, a master’s thesis, and related published research."
+research_status: "Research record: the 2021 and 2022 Journal of Vision entries are conference abstracts, alongside a master’s thesis. A related full journal article on temporal correlations was published in PLOS Computational Biology in 2025; it is a separate publication."
+research_sources:
+  - label: "Journal of Vision (2021), abstract 2137"
+    url: https://doi.org/10.1167/jov.21.9.2137
+  - label: "Journal of Vision (2022), abstract 3830"
+    url: https://doi.org/10.1167/jov.22.14.3830
+  - label: "PLOS Computational Biology (2025)"
+    url: https://doi.org/10.1371/journal.pcbi.1013001
 ---
-
-# Temporal synchrony and structure in visual segmentation
 
 How does the visual system use **time** to decide which elements belong together?  
 In this research line, we combine **segmentation tasks**, **common-fate motion displays**, and a **synchrony detection / grouping paradigm** to dissect two key temporal cues:
@@ -92,10 +99,10 @@ Together, these studies help refine theories of **temporal vision and perceptual
 ## Publications and thesis
 
 - **Chen, Y.-J., & Huang, P.-C. (2021).** Temporal synchrony accompany with structure cue is more effective in the segmentation task. *Journal of Vision, 21*(9), 2137.  
-  DOI: 10.1167/jov.21.9.2137
+  DOI: [10.1167/jov.21.9.2137](https://doi.org/10.1167/jov.21.9.2137)
 
 - **Chen, Y.-J., & Huang, P.-C. (2022).** Generalized form of common fate: Evidence of structure dominance effect. *Journal of Vision, 22*(14), 3830.  
-  DOI: 10.1167/jov.22.14.3830
+  DOI: [10.1167/jov.22.14.3830](https://doi.org/10.1167/jov.22.14.3830)
 
 - **Chen, Y.-J. (2022).** *Temporal structure does not trump temporal synchrony in low temporal frequency: Implication and its potential interpretation.* Master’s thesis, National Cheng Kung University, Department of Psychology.
 

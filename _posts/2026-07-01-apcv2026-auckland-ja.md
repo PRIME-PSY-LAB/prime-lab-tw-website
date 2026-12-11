@@ -3,7 +3,7 @@ title: "APCV 2026 オークランド参加記録：temporal segmentation と属�
 lang: ja
 translation_key: apcv2026-auckland
 permalink: /ja/2026/07/01/apcv2026-auckland.html
-image: /images/activity/apcv2026-auckland-harbour.jpg
+image: /images/optimized/activity/apcv2026-auckland-harbour.webp
 author: Yen-Ju Chen
 tags:
   - ニュース
@@ -11,13 +11,14 @@ tags:
   - 視覚知覚
   - temporal segmentation
   - 心理物理学
+seo_description: "PRIME Lab のオークランド APCV 2026 参加記録。時間的分割と属性間統合の研究発表、学術交流をご紹介します。"
 ---
 
-![APCV 2026 参加時のオークランド港の眺め]({{ "/images/activity/apcv2026-auckland-harbour.jpg" | relative_url }})
+![APCV 2026 参加時のオークランド港の眺め]({{ "/images/optimized/activity/apcv2026-auckland-harbour.webp" | relative_url }})
 
 2026 年 7 月 1 日から 7 月 4 日まで、ニュージーランドのオークランドで開催された APCV & EPC 2026 に参加しました。会場はオークランド大学で、港と街を見渡すところから始まり、その後は視覚科学と実験心理学に関する発表と議論が続く数日間となりました。
 
-![オークランド大学 City Campus]({{ "/images/activity/apcv2026-university-of-auckland.jpg" | relative_url }})
+![オークランド大学 City Campus]({{ "/images/optimized/activity/apcv2026-university-of-auckland.webp" | relative_url }})
 
 ## APCV & EPC 2026 への参加
 
@@ -29,7 +30,7 @@ PRIME Lab にとって、今回の主な目的は temporal segmentation に関�
 
 ## 今回の発表
 
-![APCV 2026 の poster session で研究を発表する Yen-Ju Chen]({{ "/images/activity/apcv2026-poster-session.jpg" | relative_url }})
+![APCV 2026 の poster session で研究を発表する Yen-Ju Chen]({{ "/images/optimized/activity/apcv2026-poster-session.webp" | relative_url }})
 
 発表したポスターの題目は **"Integration of visual attributes in spatial segmentation based on temporal asynchrony revealed by a noise masking paradigm"** で、著者は Yen-Ju Chen、Zitang Sun、Shin'ya Nishida です。
 

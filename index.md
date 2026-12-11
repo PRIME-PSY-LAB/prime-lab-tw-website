@@ -1,9 +1,15 @@
 ---
 lang: en
 translation_key: home
+seo_description: "PRIME Lab at Soochow University, led by Yen-Ju Chen, studies visual perception and temporal processing with psychophysics, computational modeling, and machine learning."
+seo_title: "PRIME Lab | Visual Perception at Soochow University"
 ---
 
 # About PRIME Lab
+
+**PRIME Lab** is based in the [Department of Psychology, Soochow University](https://web-ch.scu.edu.tw/psy/) in Taipei, Taiwan, and is led by [Yen-Ju Chen]({{ '/members/Yen-Ju-CHEN.html' | relative_url }}). Our Chinese name is 知覺表徵與資訊建模實驗室, formerly 知覺表徵與建模實驗室.
+
+
 
 Our lab investigates **visual perception and temporal processing**, with a focus on:
 
@@ -21,8 +27,13 @@ You can explore our lab through:
 - [Team]({{ "/team/" | relative_url }}) - information about our members and collaborators.  
 - [Blog]({{ "/blog/" | relative_url }}) - records of our milestones and lab updates.  
 - [Activities]({{ "/activity/" | relative_url }}) - news, talks, and image archives from academic or social events.  
-- [Contact]({{ "/contact/" | relative_url }}) - how to visit, collaborate, or join the lab.  
+- [Contact]({{ "/contact/" | relative_url }}) - how to visit, collaborate, or join the lab.
 
+## Joining and collaboration
+
+We welcome inquiries from undergraduate and master's students at Soochow University and other institutions, doctoral students at other universities, and postdoctoral researchers. Research collaborators are also welcome. Participation arrangements and available opportunities are discussed individually; this invitation does not announce specific vacancies.
+
+Email [prime.lab.tw@gmail.com](mailto:prime.lab.tw@gmail.com) with a short introduction, your institution or role, research interests, and the purpose of your inquiry. A CV or portfolio is optional. [Contact and visits]({{ '/contact/' | relative_url }}).
 
 {% include section.html %}
 
@@ -51,9 +62,9 @@ You can explore our lab through:
     {%- if post and post_lang == "en" -%}
     <article class="highlight-card">
 
-      <a href="{{ post.url | relative_url }}" class="highlight-image-link">
+      <a href="{{ post.url | relative_url }}" class="highlight-image-link" aria-label="{{ post.title | xml_escape }}">
         {% if post.image %}
-          <img src="{{ post.image | relative_url }}" class="highlight-image">
+          <img src="{{ post.image | relative_url }}" class="highlight-image" alt="{{ post.title | xml_escape }}" loading="lazy" decoding="async">
         {% else %}
           <div class="highlight-image placeholder"></div>
         {% endif %}

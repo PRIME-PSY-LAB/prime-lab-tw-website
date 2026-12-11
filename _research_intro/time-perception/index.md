@@ -4,6 +4,11 @@ title: Influence of Arousal to time perception under positive IAPS picture-Contr
 lang: en
 translation_key: time-perception
 permalink: /research/time-perception/
+seo_description: "An undergraduate thesis and conference poster examining arousal and time perception under positive IAPS pictures while controlling approach motivation."
+research_status: "Research record: this page summarizes an undergraduate thesis and a 2019 conference poster listed in the PI profile. No full journal article or public thesis link has been verified for this project."
+research_sources:
+  - label: "Yen-Ju Chen — research record"
+    url: /members/Yen-Ju-CHEN.html
 ---
 
 ## Overview
@@ -12,7 +17,7 @@ This project examined how **positive emotion, arousal, and approach motivation**
 shape human **perceived time**. While many studies report that high-arousal emotional
 events “feel longer,” results for positive emotion are surprisingly inconsistent.
 Some experiments find that high-arousal positive pictures lengthen perceived time,
-others find no effect, and some even show shorter perceived durations. :contentReference[oaicite:0]{index=0}  
+others find no effect, and some even show shorter perceived durations.
 
 The working hypothesis was that these divergent findings are not noise, but reflect
 the influence of **approach motivation**. High approach motivation (e.g., wanting to
@@ -27,7 +32,7 @@ This project tested how these forces interact, using the **Scalar Expectancy The
 
 Across three experiments, undergraduate students from Soochow University
 (approximately 30–40 participants per experiment) completed a computerized time-estimation task
-for course credit or a small monetary reward. :contentReference[oaicite:1]{index=1}  
+for course credit or a small monetary reward.
 
 ### Stimuli
 
@@ -36,7 +41,7 @@ for course credit or a small monetary reward. :contentReference[oaicite:1]{index
   - **Low-arousal** positive pictures
   - **High-arousal** positive pictures  
 - Valence was matched across the two sets, whereas arousal ratings differed reliably
-  (high-arousal > low-arousal). :contentReference[oaicite:2]{index=2}  
+  (high-arousal > low-arousal).
 
 ### Task and design
 
@@ -56,7 +61,7 @@ Approach motivation was manipulated by **reward contingency**:
 - **High-approach condition**: participants were told they could obtain some of the
   picture stimuli (or related postcards) as a reward after the experiment.
 - **Low-approach condition**: no such expectation was created, though all participants
-  later received a small gift so that ethical treatment was identical. :contentReference[oaicite:3]{index=3}  
+  later received a small gift so that ethical treatment was identical.
 
 For each participant and condition, a **linear regression** of estimated time on
 physical time was fitted. Within the SET framework:
@@ -74,7 +79,7 @@ physical time was fitted. Within the SET framework:
   basic arousal effect.
 - Approach motivation did **not** produce a clear main effect on perceived duration.
 - In SET terms, arousal modestly affected the **intercept**, but there was
-  no robust evidence that pacemaker rate differed across conditions. :contentReference[oaicite:4]{index=4}  
+  no robust evidence that pacemaker rate differed across conditions.
 
 **Interpretation:** Random mixing likely allowed **high-arousal trials to “spill over”**
 onto neighboring low-arousal trials through slow emotional recovery, masking the
@@ -96,7 +101,7 @@ role of approach motivation.
   - Under **high approach**, the pacemaker **slope was reduced**, especially for
     high-arousal pictures.
   - For **low approach**, high arousal increased perceived time mainly by raising
-    the **intercept**, consistent with more effective pulse accumulation. :contentReference[oaicite:5]{index=5}  
+    the **intercept**, consistent with more effective pulse accumulation.
 
 **Interpretation:** When arousal is cleanly separated in time, **approach motivation
 counteracts the lengthening effect of arousal**, largely by slowing the effective
@@ -112,7 +117,7 @@ pacemaker rate or increasing pulse loss.
   increased with physical duration.
 - Analysis suggested that in this schedule, approach motivation mainly influenced
   the **slope**, with high-approach participants showing a generally **faster
-  internal clock** across both arousal levels. :contentReference[oaicite:6]{index=6}  
+  internal clock** across both arousal levels.
 
 **Interpretation:** Presenting high-arousal pictures first may recruit emotion
 regulation or attentional strategies that alter how subsequent trials are processed.
@@ -132,7 +137,7 @@ on time perception.
    - Arousal primarily impacts the **pacemaker** and sometimes the **gate**.
    - Approach motivation can operate on **both components**:
      reducing pacemaker speed in high-arousal contexts and increasing pulse
-     loss via the attentional gate when arousal is low. :contentReference[oaicite:7]{index=7}  
+     loss via the attentional gate when arousal is low.
 4. These findings help explain why **positive-emotion studies show inconsistent
    arousal effects**: different experiments implicitly induce different levels of
    approach motivation and use different presentation schedules.

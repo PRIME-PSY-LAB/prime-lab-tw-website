@@ -4,9 +4,13 @@ title: Comorbidity Network of Physical and Mental Disorders
 lang: en
 translation_key: comorbidity-network
 permalink: /research/comorbidity-network/
+seo_description: "A disease-network project applying weighted alternating least squares to physical and mental disorder comorbidity. Based on an IEEE MDM 2019 conference publication."
+research_status: "Published conference research: the source is the IEEE MDM 2019 proceedings paper. Clinical applications discussed below are potential implications, not validated diagnostic tools."
+research_sources:
+  - label: "IEEE MDM (2019)"
+    url: https://doi.org/10.1109/MDM.2019.00112
 ---
 
-# Comorbidity Network of Physical & Mental Disorders
 Understanding how diseases co-occur can reveal shared biological mechanisms, lifestyle risks, and healthcare pathways.  
 This project examines *population-level comorbidity patterns* and introduces a **Weighted Alternating Least Squares (WALS)** method to reconstruct and analyze disease relations from large health-record datasets.
 
@@ -78,7 +82,7 @@ WALS enhances weaker but meaningful correlations while suppressing noise from ac
 
 ## Figure
 
-![Comorbidity network figure]({{'/images/Research_Intro_image/comorbidity-network/IMG1.png' | relative_url}})
+![Comorbidity network figure]({{'/images/optimized/Research_Intro_image/comorbidity-network/IMG1.webp' | relative_url}})
 
 *Figure. (a) Research workflow (data → matrix → embedding → network).  
 (b) Conceptual comorbidity network.  

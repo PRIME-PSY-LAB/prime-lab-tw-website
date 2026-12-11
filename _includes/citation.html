@@ -10,7 +10,7 @@
 
 <div class="citation-container">
   <div class="citation">
-    {% if include.style == "rich" %}
+    {% if include.style == "rich" and citation.image and citation.image != "" %}
       <a
         {% if citation.link %}
           href="{{ citation.link | relative_url | uri_escape }}"
@@ -47,16 +47,7 @@
         {% endif %}
         tabindex="0"
       >
-        {{
-          citation.authors
-          | join: ","
-          | split: ","
-          | array_carve: 5
-          | join: ", "
-          | markdownify
-          | remove: "<p>" | remove: "</p>"
-          | default: "[no author info]"
-        }}
+        {{ citation.authors | array_carve: 5 | prime_authors }}
       </div>
 
       <div class="citation-details">
@@ -65,7 +56,13 @@
         </span>
         &nbsp;·&nbsp;
         <span class="citation-date">
-          {{- citation.date | default: "[no date info]" | date: "%d %b %Y" -}}
+          {%- if citation.date_precision == "year" -%}
+            {{- citation.date | date: "%Y" -}}
+          {%- elsif citation.date_precision == "month" -%}
+            {{- citation.date | date: "%Y-%m" -}}
+          {%- else -%}
+            {{- citation.date | date: "%Y-%m-%d" -}}
+          {%- endif -%}
         </span>
         &nbsp;·&nbsp;
         <span class="citation-id">
@@ -73,6 +70,9 @@
         </span>
       </div>
 
+      {% if citation.image_source %}
+        <small class="citation-image-credit"><a href="{{ citation.image_source }}">{{ citation.image_credit | xml_escape }}</a> · <a href="{{ citation.image_license }}">CC BY-NC-ND 4.0</a></small>
+      {% endif %}
       {% if include.style == "rich" %}
         {% if citation.description %}
           <div class="citation-description">

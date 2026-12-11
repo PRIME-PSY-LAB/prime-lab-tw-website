@@ -2,7 +2,7 @@
 title: "国際的な研究を学びの場へ：立命館大学・佐良土晟博士の講演"
 lang: ja
 translation_key: akira-sarodo-visual-adaptation
-image: /images/blog/akira-sarodo-20261103/seminar-audience.jpg
+image: /images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp
 permalink: /ja/2026/11/03/akira-sarodo-visual-adaptation.html
 author: Yen-Ju Chen
 highlight: true
@@ -11,6 +11,7 @@ tags:
   - 国際交流
   - 視覚知覚
   - 東呉大学
+seo_description: "Akira Sarodo 博士が東呉大学と PRIME Lab を訪問。視覚順応の国際研究を授業に取り入れ、学生・研究者との交流を行いました。"
 ---
 
 <!-- excerpt start -->
@@ -18,8 +19,8 @@ tags:
 <!-- excerpt end -->
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/seminar-audience.jpg"
-  link="/images/blog/akira-sarodo-20261103/seminar-audience.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/seminar-audience.webp"
   caption="C301 教室で英語の講演に参加する心理学科の学生。"
   width="100%"
 %}
@@ -41,15 +42,15 @@ tags:
 <div class="seminar-photo-grid">
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/research-presentation.jpg"
-  link="/images/blog/akira-sarodo-20261103/research-presentation.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/research-presentation.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/research-presentation.webp"
   caption="視覚順応研究の実験設計と結果を説明する佐良土博士。"
   width="100%"
 %}
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/classroom-view.jpg"
-  link="/images/blog/akira-sarodo-20261103/classroom-view.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/classroom-view.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/classroom-view.webp"
   caption="教室後方から見た講演者と発表画面。"
   width="100%"
 %}
@@ -63,8 +64,8 @@ tags:
 ご来訪くださった佐良土博士、ならびに参加した学生・教員の皆さまに感謝します。
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/faculty-and-visitors-child-redacted.webp"
   caption="写真の成人は左から、学科主任、佐良土晟博士、陳彥儒、同行の研究者。"
   width="100%"
 %}
@@ -74,15 +75,15 @@ tags:
 <div class="seminar-photo-grid seminar-photo-grid--portraits">
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-1-child-redacted.webp"
   caption="来訪した研究者と東呉大学心理学科の教員による記念撮影。"
   width="100%"
 %}
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
-  link="/images/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
+  image="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/visit-portrait-2-child-redacted.webp"
   caption="別の角度から撮影した来訪時の記念写真。"
   width="100%"
 %}
@@ -94,8 +95,8 @@ tags:
 <summary>講演ポスター：題目と講演者紹介</summary>
 
 {% include figure.html
-  image="/images/blog/akira-sarodo-20261103/seminar-poster.jpg"
-  link="/images/blog/akira-sarodo-20261103/seminar-poster.jpg"
+  image="/images/optimized/blog/akira-sarodo-20261103/seminar-poster.webp"
+  link="/images/optimized/blog/akira-sarodo-20261103/seminar-poster.webp"
   caption="2026 年 11 月 3 日の心理学科講演会ポスター。"
   width="100%"
 %}

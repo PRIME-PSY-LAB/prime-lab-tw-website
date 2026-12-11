@@ -88,7 +88,7 @@
 - title: 視覺分割中的時間同步與結構
   subtitle: 時間結構何時會勝過同步性？
   group: Past
-  image: images/Research_Intro_image/temporal-async-seg/model_fit_plot.bmp
+  image: images/optimized/Research_Intro_image/temporal-async-seg/model_fit_plot.webp
   link: /zh/research/temporal-async-seg/
   authors:
     - Yen-Ju Chen
@@ -108,7 +108,7 @@
 - title: 身心疾病共病網路
   subtitle: 多疾病互動的網路建模
   group: Past
-  image: images/Research_Intro_image/comorbidity-network/IMG1.png
+  image: images/optimized/Research_Intro_image/comorbidity-network/IMG1.webp
   link: /zh/research/comorbidity-network/
   participants:
     - name: 陳彥儒

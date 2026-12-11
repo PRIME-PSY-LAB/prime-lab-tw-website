@@ -6,6 +6,7 @@ permalink: /zh/publication/
 nav:
   order: 2
   tooltip: 期刊、會議與預印本
+seo_description: "瀏覽 PRIME Lab 的期刊論文、會議摘要與預印本，查看作者、可核實的出版日期、DOI 連結及研究主題。"
 ---
 
 # {% include icon.html icon="fa-solid fa-book-open" %} 發表成果
@@ -49,13 +50,13 @@ PRIME Lab 的發表成果聚焦於人類知覺如何將動態、雜訊且不穩�
 
             <p class="pub-highlight-meta">
               {% if pub.authors %}
-                <span class="pub-highlight-authors">{{ pub.authors | join: ", " }}</span>
+                <span class="pub-highlight-authors">{{ pub.authors | prime_authors }}</span>
               {% endif %}
               {% if pub.publisher %}
                 · <span class="pub-highlight-publisher">{{ pub.publisher }}</span>
               {% endif %}
               {% if pub.date %}
-                · <span class="pub-highlight-date">{{ pub.date | date: "%Y-%m-%d" }}</span>
+                · <span class="pub-highlight-date">{{ pub.date | publication_date: pub.date_precision }}</span>
               {% endif %}
             </p>
 

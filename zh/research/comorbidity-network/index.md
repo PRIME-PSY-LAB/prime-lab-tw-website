@@ -4,14 +4,17 @@ title: 身心疾病共病網路
 lang: zh
 translation_key: comorbidity-network
 permalink: /zh/research/comorbidity-network/
-image: /images/Research_Intro_image/comorbidity-network/IMG1.png
+image: /images/optimized/Research_Intro_image/comorbidity-network/IMG1.webp
 tags:
   - 資料探勘
   - 疾病網路
   - 高齡化
+seo_description: "以加權交替最小平方法建立身心疾病共病網絡，介紹研究方法與可能意涵，並連結 IEEE MDM 2019 已發表會議論文。"
+research_status: "已發表會議研究：來源為 IEEE MDM 2019 會議論文。下文所述臨床應用為可能方向，並非已驗證的診斷工具。"
+research_sources:
+  - label: "IEEE MDM (2019)"
+    url: https://doi.org/10.1109/MDM.2019.00112
 ---
-
-# 身心疾病共病網路
 
 理解疾病如何共同出現，可以揭示共享的生物機制、生活型態風險與醫療路徑。本計畫檢驗**人口層級的共病模式**，並導入 **Weighted Alternating Least Squares (WALS)** 方法，從大型健康紀錄資料中重建並分析疾病關係。
 
@@ -89,7 +92,7 @@ WALS 能強化較弱但有意義的相關，同時抑制偶然共同發生所造
 
 ## 圖示
 
-![Comorbidity network figure]({{ "/images/Research_Intro_image/comorbidity-network/IMG1.png" | relative_url }})
+![Comorbidity network figure]({{ "/images/optimized/Research_Intro_image/comorbidity-network/IMG1.webp" | relative_url }})
 
 *圖。（a）研究流程（資料 → 矩陣 → embedding → 網路）。（b）概念性的共病網路。（c）簡化的 WALS 處理流程。*
 

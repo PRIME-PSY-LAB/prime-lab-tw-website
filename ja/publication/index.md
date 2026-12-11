@@ -6,6 +6,7 @@ permalink: /ja/publication/
 nav:
   order: 2
   tooltip: 論文、学会発表、プレプリント
+seo_description: "PRIME Lab の学術論文、学会要旨、プレプリントを、著者、確認可能な出版日、DOI、研究テーマとともに掲載しています。"
 ---
 
 # {% include icon.html icon="fa-solid fa-book-open" %} 研究業績
@@ -49,13 +50,13 @@ PRIME Lab の研究業績は、人間の知覚が動的でノイズを含む感�
 
             <p class="pub-highlight-meta">
               {% if pub.authors %}
-                <span class="pub-highlight-authors">{{ pub.authors | join: ", " }}</span>
+                <span class="pub-highlight-authors">{{ pub.authors | prime_authors }}</span>
               {% endif %}
               {% if pub.publisher %}
                 · <span class="pub-highlight-publisher">{{ pub.publisher }}</span>
               {% endif %}
               {% if pub.date %}
-                · <span class="pub-highlight-date">{{ pub.date | date: "%Y-%m-%d" }}</span>
+                · <span class="pub-highlight-date">{{ pub.date | publication_date: pub.date_precision }}</span>
               {% endif %}
             </p>
 

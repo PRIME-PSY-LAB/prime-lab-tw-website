@@ -5,6 +5,7 @@ translation_key: research
 nav:
   order: 1
   tooltip: Research direction, projects, environment
+seo_description: "Explore PRIME Lab research on visual perception, temporal segmentation, motion processing, object recognition, and computational modeling, with research equipment and project details."
 ---
 
 # {% include icon.html icon="fa-solid fa-wrench" %} Research

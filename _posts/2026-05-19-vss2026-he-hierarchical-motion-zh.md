@@ -11,6 +11,7 @@ tags:
   - 視知覺
   - 運動知覺
   - 階層運動
+seo_description: "何紫薇於 VSS 2026 發表階層式運動知覺合作研究，介紹海報主題、合作成員與會議照片。"
 ---
 
 ![何子維於 VSS 2026 發表階層運動知覺研究海報]({{ "/images/activity/vss2026-he-poster-session.jpg" | relative_url }})
@@ -19,7 +20,7 @@ tags:
 
 [下載 VSS 2026 海報]({{ "/assets/posters/vss2026-he-hierarchical-motion-poster.pdf" | relative_url }})
 
-![VSS 2026 海報預覽]({{ "/images/blog/vss2026-he-hierarchical-motion/poster-preview.png" | relative_url }})
+![VSS 2026 海報預覽]({{ "/images/optimized/blog/vss2026-he-hierarchical-motion/poster-preview.webp" | relative_url }})
 
 這個研究問了一個看似簡單、但其實很深的問題：當視覺場景中同時存在多層巢狀的運動結構時，究竟是哪一層會影響我們對相對運動的知覺？日常生活中的運動很少只是一個單純向量。人在走路時，身體有整體位移，手腳又相對於身體擺動；局部元素的運動，也可能被包在更大的運動物體之中。視覺系統必須判斷的不只是「什麼在動」，還包括「應該以哪個物體作為參照框架」。
 

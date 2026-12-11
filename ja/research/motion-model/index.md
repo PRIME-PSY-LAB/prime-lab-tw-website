@@ -11,9 +11,16 @@ tags:
   - 計算モデリング
   - 一次運動
   - 二次運動
+seo_description: "人間の多次視覚運動処理を扱う二経路計算モデル。学習可能な運動エネルギー検出と再帰的統合を結び、発表済み研究と DOI を紹介します。"
+research_status: "発表済み研究：Nature Machine Intelligence 論文と関連するプレプリント・学会要旨を紹介しています。査読論文と初期版は出典で区別してください。"
+research_sources:
+  - label: "Nature Machine Intelligence (2025)"
+    url: https://doi.org/10.1038/s42256-025-01068-w
+  - label: "arXiv (2023)"
+    url: https://arxiv.org/abs/2305.09156
+  - label: "Journal of Vision (2024), abstract 374"
+    url: https://doi.org/10.1167/jov.24.10.374
 ---
-
-# 多階層の人間視覚運動処理の機械学習モデル
 
 このプロジェクトでは、生物視覚に着想を得た運動知覚モデルを開発します。モデルは**一次運動**（輝度に基づく運動）と**高次特徴運動**の両方を処理し、自然場面における人間視覚と比較されます。
 
@@ -79,7 +86,7 @@ tags:
 
 ## 図
 
-![二経路型運動知覚モデル]({{ "/images/Research_Intro_image/motion-model/image.png" | relative_url }})
+![二経路型運動知覚モデル]({{ "/images/optimized/Research_Intro_image/motion-model/image.webp" | relative_url }})
 ![モデル出力例]({{ "/images/Research_Intro_image/motion-model/modeldemo.gif" | relative_url }})
 
 *図。二段階・二経路型運動モデルの概要。第 1 段階は一次運動と高次運動のための学習可能な motion-energy sensors を実装し、第 2 段階はグラフベースの recurrent network で局所運動を統合する。*
@@ -88,16 +95,16 @@ tags:
 
 Sun, Z., **Chen, Y.-J.**, Yang, Y.-H., Li, Y., & Nishida, S.  
 Machine learning modelling for multi-order human visual motion processing. Nature Machine Intelligence, 2025.  
-DOI: 10.1038/s42256-025-01068-w
+DOI: [10.1038/s42256-025-01068-w](https://doi.org/10.1038/s42256-025-01068-w)
 
 Sun, Z., **Chen, Y.-J.**, Yang, Y.-H., & Nishida, S.  
 Modelling Human Visual Motion Processing with Trainable Motion Energy Sensing and a Self-attention Network. arXiv:2305.09156, 2023.  
-DOI: 10.48550/arXiv.2305.09156
+DOI: [10.48550/arXiv.2305.09156](https://doi.org/10.48550/arXiv.2305.09156)
 
 Sun, Z., **Chen, Y.-J.**, Yang, Y.-H., & Nishida, S.  
 Modeling of Human Motion Perception Mechanism: A Simulation based on Deep Neural Network and Attention Transformer. Journal of Vision, 23(9), 4894, 2023.  
-DOI: 10.1167/jov.23.9.4894
+DOI: [10.1167/jov.23.9.4894](https://doi.org/10.1167/jov.23.9.4894)
 
 Sun, Z., **Chen, Y.-J.**, Yang, Y.-H., & Nishida, S.  
 Acquisition of second-order motion perception by learning to recognize the motion of objects made by non-diffusive materials. Journal of Vision, 24(10), 374, 2024.  
-DOI: 10.1167/jov.24.10.374
+DOI: [10.1167/jov.24.10.374](https://doi.org/10.1167/jov.24.10.374)

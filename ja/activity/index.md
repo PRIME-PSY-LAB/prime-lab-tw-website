@@ -6,6 +6,7 @@ permalink: /ja/activity/
 nav:
   order: 5
   tooltip: 研究、教育、研究室アルバム
+seo_description: "PRIME Lab の学会参加、招待講演、研究交流、研究室生活の写真を、説明と関連記事とともにご紹介します。"
 ---
 
 # {% include icon.html icon="fa-solid fa-soccer-ball" %} 活動
